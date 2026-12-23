@@ -156,7 +156,6 @@ export default function Services() {
                         className="group flex w-full items-start justify-between gap-6 py-7 text-left"
                       >
                         <div>
-                          <div className="mb-3 font-label text-[10px] tracking-[.2em] text-sage">0{index + 1}</div>
                           <h3 className={`text-2xl tracking-tight transition-colors duration-300 ${isOpen ? "text-sage" : "text-ivory"}`}>
                             {service.title}
                           </h3>

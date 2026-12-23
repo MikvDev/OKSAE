@@ -14,7 +14,7 @@ export default function Hero() {
         className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-graphite/90 via-graphite/40 to-graphite/15"
       />
 
-      <div className="relative z-10 mx-auto w-full max-w-[var(--container-width)] px-[var(--page-padding)] pb-28 pt-40">
+      <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-width)] flex-col items-center px-[var(--page-padding)] pb-28 pt-40 text-center">
         <h1 className="max-w-4xl text-[length:var(--text-display)]">
           Digital experiences,{" "}
           <span className="font-editorial font-normal italic text-sage">

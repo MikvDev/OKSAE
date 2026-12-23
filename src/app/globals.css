@@ -110,9 +110,9 @@
 .contact-orb { width: 30rem; height: 30rem; right: -12rem; bottom: -15rem; background: rgb(47 54 190 / .28); }
 
 .project-art { isolation: isolate; background: #171c18; }
-.project-art--one { background: radial-gradient(circle at 48% 40%, #2b9a70 0, #0c4e39 34%, #08231b 76%); }
-.project-art--two { background: radial-gradient(circle at 80% 20%, #b7a2ed 0, #5c4d91 38%, #171421 100%); }
-.project-art--three { background: radial-gradient(circle at 35% 30%, #a9c58e 0, #4d6745 32%, #17211b 78%); }
+.project-art--one { background: radial-gradient(circle at 40% 35%, #7d8a50 0, #3a4426 45%, #1f2416 100%); }
+.project-art--two { background: radial-gradient(circle at 75% 25%, #e6ead4 0, #c6d3a4 40%, #a4aa91 100%); }
+.project-art--three { background: radial-gradient(circle at 30% 70%, #505A3D 0, #2a2a22 60%, #1f2416 100%); }
 .project-art__grain {
   position: absolute;
   inset: 0;

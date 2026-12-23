@@ -1,40 +1,53 @@
 /**
- * Projetos do estúdio.
+ * Projetos do portfólio da OKSAE.
  *
- * Os itens abaixo são PLACEHOLDERS. Não representam trabalhos reais.
- * Substitua por projetos verdadeiros (com imagem, link e tecnologias)
- * e remova o campo `placeholder` quando isso acontecer.
+ * Para adicionar um trabalho, inclua um item em `projects`.
+ * - `projectType` aceita apenas: "PROJETO CONCEITUAL", "PROJETO AUTORAL" ou "PROJETO PARA CLIENTE".
+ * - `caseStudyUrl` é opcional. Sem ele, o card não vira link.
+ * - `image` é opcional. Sem ele, o card usa a composição visual padrão.
+ *
+ * Os itens abaixo são MODELOS vazios. Não representam clientes, resultados
+ * nem depoimentos. Substitua pelos projetos reais quando forem publicados.
  */
+export type ProjectType =
+  | "PROJETO CONCEITUAL"
+  | "PROJETO AUTORAL"
+  | "PROJETO PARA CLIENTE";
+
 export type Project = {
+  id: string;
   name: string;
   category: string;
+  projectType: ProjectType;
   description: string;
-  technologies?: string[];
-  href?: string;
+  specialties: string[];
   image?: string;
-  placeholder: boolean;
+  caseStudyUrl?: string;
 };
 
 export const projects: Project[] = [
   {
-    name: "Projeto em breve 01",
-    category: "Categoria",
-    description: "Descrição curta do projeto.",
-    technologies: [],
-    placeholder: true,
+    id: "projeto-01",
+    name: "Nome do projeto",
+    category: "Categoria ou segmento",
+    projectType: "PROJETO CONCEITUAL",
+    description: "Descrição breve da proposta da marca.",
+    specialties: ["Especialidade"],
   },
   {
-    name: "Projeto em breve 02",
-    category: "Categoria",
-    description: "Descrição curta do projeto.",
-    technologies: [],
-    placeholder: true,
+    id: "projeto-02",
+    name: "Nome do projeto",
+    category: "Categoria ou segmento",
+    projectType: "PROJETO AUTORAL",
+    description: "Descrição breve da proposta da marca.",
+    specialties: ["Especialidade"],
   },
   {
-    name: "Projeto em breve 03",
-    category: "Categoria",
-    description: "Descrição curta do projeto.",
-    technologies: [],
-    placeholder: true,
+    id: "projeto-03",
+    name: "Nome do projeto",
+    category: "Categoria ou segmento",
+    projectType: "PROJETO PARA CLIENTE",
+    description: "Descrição breve da proposta da marca.",
+    specialties: ["Especialidade"],
   },
 ];
