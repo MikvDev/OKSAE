@@ -9,7 +9,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-4 z-50 px-4 text-ivory">
+    <header className="fixed inset-x-0 top-0 z-50 w-full text-ivory">
       <a
         href="#conteudo"
         className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:rounded-full focus:bg-sage focus:px-4 focus:py-2 focus:text-graphite"
@@ -21,7 +21,7 @@ export default function Navbar() {
 
       <nav
         aria-label="Principal"
-        className="liquid-glass mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between rounded-full pl-5 pr-2 md:pl-6"
+        className="liquid-glass flex h-20 w-full items-center justify-between rounded-none border-x-0 border-t-0 px-[var(--page-padding)]"
       >
         <a href="#topo" className="flex items-center gap-3 font-medium">
           <BrandMark className="h-9 w-9 text-sage" />
@@ -52,7 +52,7 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="mr-2 flex h-10 w-10 items-center justify-center rounded-full transition-colors hover:bg-ivory/10 md:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-full transition-colors hover:bg-ivory/10 md:hidden"
           aria-expanded={open}
           aria-controls="menu-mobile"
           aria-label={open ? "Fechar menu" : "Abrir menu"}
@@ -72,7 +72,7 @@ export default function Navbar() {
       <div
         id="menu-mobile"
         hidden={!open}
-        className="acrylic mx-auto mt-3 max-w-[var(--container-width)] rounded-[var(--radius-lg)] px-6 py-6 md:hidden"
+        className="acrylic w-full border-x-0 rounded-none px-[var(--page-padding)] py-6 md:hidden"
       >
         <ul className="flex flex-col gap-5 text-lg">
           {site.nav.map((item) => (
