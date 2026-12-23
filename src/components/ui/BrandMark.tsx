@@ -1,19 +1,17 @@
-import Image from "next/image";
-
 /**
  * Símbolo oficial da OKSAE.
- * A imagem é servida sem passar pelo otimizador do Next para preservar o arquivo original.
+ * Usa uma tag img nativa para servir o arquivo público diretamente,
+ * sem passar pelo componente/otimizador de imagens do Next.js.
  */
 export default function BrandMark({ className = "" }: { className?: string }) {
   return (
-    <Image
+    <img
       src="/images/oksae-symbol.webp"
-      alt=""
+      alt="Símbolo da OKSAE"
       width={100}
       height={100}
-      unoptimized
       className={className}
-      aria-hidden="true"
+      decoding="async"
     />
   );
 }

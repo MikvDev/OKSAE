@@ -31,7 +31,7 @@ export default function Hero() {
             <span className="h-px w-8 bg-sage" />
             Estúdio independente · Design & tecnologia
           </p>
-          <h1 className="max-w-4xl text-[clamp(3.5rem,9vw,8.5rem)] font-medium leading-[.91] tracking-[-.075em]">
+          <h1 className="max-w-4xl text-[clamp(3rem,7vw,6.5rem)] font-medium leading-[.91] tracking-[-.075em]">
             Digital, com
             <br />
             <span className="font-editorial font-normal italic text-[#b4c09a]">raízes.</span>
