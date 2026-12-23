@@ -138,10 +138,10 @@ export default function ProcessGrowth() {
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div className="flex flex-col gap-5">
-            <p className="font-label text-[var(--text-micro)] uppercase tracking-[0.14em] text-mineral">
+            <p className="font-label text-[var(--text-small)] text-mineral">
               Do briefing ao ar
             </p>
-            <h2 className="text-[length:var(--text-h2)] uppercase tracking-[0.02em]">
+            <h2 className="text-[length:var(--text-h2)]">
               Nosso processo
             </h2>
           </div>
@@ -200,7 +200,7 @@ export default function ProcessGrowth() {
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="flex flex-col"
                   >
-                    <span className="mt-3 font-label text-[10px] uppercase tracking-[0.2em] text-mineral">
+                    <span className="mt-3 font-label text-xs text-mineral">
                       {stages[index].label}
                     </span>
                     <h3 className="mt-2 text-2xl">{step.title}</h3>

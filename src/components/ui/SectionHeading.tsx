@@ -15,7 +15,7 @@ export default function SectionHeading({
 
   return (
     <header className={`flex flex-col gap-5 ${alignment}`}>
-      <p className="font-label text-[var(--text-micro)] uppercase tracking-[0.14em] text-mineral">
+      <p className="font-label text-[var(--text-small)] text-mineral">
         {eyebrow}
       </p>
       <h2 className="text-[length:var(--text-h2)]">{title}</h2>

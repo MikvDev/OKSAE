@@ -5,7 +5,6 @@ import { site } from "@/data/site";
 export default function Contact() {
   return (
     <section id="contato" className="relative overflow-hidden bg-graphite py-32 text-ivory md:py-44">
-      <div aria-hidden="true" className="contact-orb" />
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <Reveal className="relative z-10">
           

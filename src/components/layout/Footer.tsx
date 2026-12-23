@@ -18,14 +18,14 @@ export default async function Footer() {
             <p className="mt-7 max-w-sm font-editorial text-3xl italic leading-tight text-sage">{site.signature}</p>
           </div>
           <div className="md:col-span-3">
-            <p className="mb-5 font-label text-[10px] uppercase tracking-[.2em] text-ivory/40">Explore</p>
+            <p className="mb-5 font-label text-xs text-ivory/40">Explore</p>
             <ul className="flex flex-col gap-3 text-sm text-ivory/65">
               {site.nav.map((item) => <li key={item.href}><a href={item.href} className="transition-colors hover:text-sage">{item.label}</a></li>)}
               <li><a href="#contato" className="transition-colors hover:text-sage">Contato</a></li>
             </ul>
           </div>
           <div className="md:col-span-3">
-            <p className="mb-5 font-label text-[10px] uppercase tracking-[.2em] text-ivory/40">Vamos conversar?</p>
+            <p className="mb-5 font-label text-xs text-ivory/40">Vamos conversar?</p>
             <a href={site.contactUrl} className="group inline-flex items-center gap-2 text-sm text-ivory/70 transition-colors hover:text-sage">
               Entre em contato <ArrowUpRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
             </a>
