@@ -4,6 +4,7 @@ export type Service = {
   title: string;
   icon: LucideIcon;
   items: string[];
+  detail: string;
 };
 
 export const services: Service[] = [
@@ -16,6 +17,7 @@ export const services: Service[] = [
       "Prototipação",
       "Design responsivo",
     ],
+    detail: "Interfaces pensadas para guiar o olhar, com hierarquia clara, composição refinada e telas que se adaptam a qualquer dispositivo.",
   },
   {
     title: "Desenvolvimento Web",
@@ -26,6 +28,7 @@ export const services: Service[] = [
       "Aplicações web",
       "Interfaces responsivas",
     ],
+    detail: "Estruturas modulares e bem organizadas, com código limpo e fácil de manter, prontas para crescer junto com o seu negócio.",
   },
   {
     title: "Experiências Digitais",
@@ -35,5 +38,6 @@ export const services: Service[] = [
       "Experiências interativas",
       "Otimização visual e funcional",
     ],
+    detail: "Interações e movimentos que conectam marca e pessoas, com elementos visuais que respondem ao toque e à rolagem.",
   },
 ];
