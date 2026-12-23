@@ -1,4 +1,3 @@
-import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 import { site } from "@/data/site";
 
 export default function Hero() {
@@ -9,16 +8,26 @@ export default function Hero() {
     >
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-20 bg-cover bg-center opacity-30"
-        
-      />
-      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.88)_48%,rgb(5_6_5/.38)_100%),linear-gradient(0deg,#050605_0%,transparent_65%)]" />
-      <div aria-hidden="true" className="hero-orb hero-orb--green" />
-      <div aria-hidden="true" className="hero-orb hero-orb--blue" />
+        className="absolute inset-y-0 right-0 z-0 flex w-full items-center justify-center md:right-[2%] md:w-[58%]"
+      >
+        <img
+          src="/images/oksae-organic-core.svg"
+          alt=""
+          width="1400"
+          height="788"
+          fetchPriority="high"
+          decoding="async"
+          className="h-auto w-[min(100%,760px)] object-contain opacity-75 md:opacity-95"
+        />
+      </div>
 
-      <div className="mx-auto flex w-full max-w-[var(--container-width)] flex-1 flex-col justify-center px-[var(--page-padding)] pb-24 pt-36">
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 z-[1] bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.96)_28%,rgb(5_6_5/.72)_54%,rgb(5_6_5/.12)_100%),linear-gradient(0deg,#050605_0%,transparent_55%)]"
+      />
+
+      <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-width)] flex-1 flex-col justify-center px-[var(--page-padding)] pb-24 pt-36">
         <div className="max-w-5xl">
-          
           <h1 className="max-w-4xl text-[clamp(3rem,7vw,6.5rem)] font-medium leading-[.91] tracking-[-.075em]">
             Digital, com
             <br />
@@ -30,12 +39,9 @@ export default function Hero() {
             <p className="max-w-md text-base leading-relaxed text-ivory/65 md:text-lg">
               Design e desenvolvimento web para marcas que querem transformar boas ideias em experiências memoráveis.
             </p>
-            
           </div>
         </div>
       </div>
-
-      
     </section>
   );
 }
