@@ -3,13 +3,13 @@ import type { ReactNode } from "react";
 type Variant = "primary" | "secondary" | "text";
 
 const base =
-  "inline-flex items-center gap-2 font-medium transition-colors duration-[180ms] ease-[cubic-bezier(0.22,1,0.36,1)]";
+  "inline-flex items-center gap-2 font-medium transition-colors duration-200 ease-[cubic-bezier(0.22,1,0.36,1)]";
 
 const variants: Record<Variant, string> = {
   primary:
-    "rounded-full bg-sage px-6 py-3 text-graphite hover:bg-[#b3b9a2]",
+    "rounded-full bg-[#505A3D] px-6 py-3 text-[#F1EFE5] hover:bg-[#414A32]",
   secondary:
-    "rounded-full border border-current/30 px-6 py-3 hover:border-current",
+    "rounded-full border border-ivory/30 px-6 py-3 text-ivory hover:border-ivory/70",
   text: "text-current underline-offset-[6px] hover:underline",
 };
 

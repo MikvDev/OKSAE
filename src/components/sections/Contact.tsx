@@ -17,7 +17,7 @@ export default function Contact() {
             </div>
             <div className="md:col-span-4">
               <p className="mb-7 max-w-xs text-sm leading-relaxed text-ivory/55">Conte um pouco sobre o que você está imaginando. O primeiro passo começa com uma conversa.</p>
-              <a href={site.contactUrl} className="group inline-flex items-center gap-4 rounded-full bg-[#c0d1a8] px-6 py-4 text-sm font-medium text-[#11150f] transition-transform hover:-translate-y-1">
+              <a href={site.contactUrl} className="group inline-flex items-center gap-3 rounded-full bg-[#505A3D] px-6 py-3.5 text-sm font-medium text-[#F1EFE5] transition-colors duration-200 hover:bg-[#414A32]">
                 Iniciar uma conversa <ArrowUpRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
               </a>
             </div>

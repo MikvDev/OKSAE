@@ -7,20 +7,11 @@ export default function Hero() {
       id="topo"
       className="hero relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#050605] text-ivory"
     >
-      <video
-        className="hero-video absolute inset-0 -z-20 h-full w-full object-cover opacity-30"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        poster="/video/forest-poster.jpg"
+      <div
         aria-hidden="true"
-        tabIndex={-1}
-      >
-        <source src="/video/forest.webm" type="video/webm" />
-        <source src="/video/forest.mp4" type="video/mp4" />
-      </video>
+        className="absolute inset-0 -z-20 bg-cover bg-center opacity-30"
+        style={{ backgroundImage: "url('/video/forest-poster.jpg')" }}
+      />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.88)_48%,rgb(5_6_5/.38)_100%),linear-gradient(0deg,#050605_0%,transparent_65%)]" />
       <div aria-hidden="true" className="hero-orb hero-orb--green" />
       <div aria-hidden="true" className="hero-orb hero-orb--blue" />
@@ -44,10 +35,10 @@ export default function Hero() {
             </p>
             <a
               href={site.contactUrl}
-              className="group inline-flex w-fit items-center gap-4 border-b border-ivory/35 pb-3 text-sm text-ivory transition-colors hover:border-sage hover:text-sage"
+              className="group inline-flex w-fit items-center gap-3 rounded-full bg-[#505A3D] px-6 py-3.5 text-sm font-medium text-[#F1EFE5] transition-colors duration-200 hover:bg-[#414A32]"
             >
               Vamos conversar
-              <ArrowUpRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+              <ArrowUpRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </div>
         </div>

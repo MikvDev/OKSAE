@@ -19,7 +19,6 @@ export default function Navbar() {
 
       <LiquidGlassFilter />
 
-      {/* Barra flutuante em vidro líquido */}
       <nav
         aria-label="Principal"
         className="liquid-glass mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between rounded-full pl-5 pr-2 md:pl-6"
@@ -45,7 +44,7 @@ export default function Navbar() {
         <div className="hidden md:block">
           <a
             href={site.contactUrl}
-            className="rounded-full bg-ivory/15 px-5 py-2 text-[var(--text-small)] font-medium text-ivory shadow-[inset_0_1px_0_rgb(241_238_229/0.25)] transition-colors hover:bg-sage hover:text-graphite"
+            className="rounded-full bg-[#505A3D] px-5 py-2.5 text-[var(--text-small)] font-medium text-[#F1EFE5] transition-colors hover:bg-[#414A32]"
           >
             Iniciar uma conversa
           </a>
@@ -87,7 +86,7 @@ export default function Navbar() {
         <a
           href={site.contactUrl}
           onClick={() => setOpen(false)}
-          className="mt-6 inline-flex rounded-full bg-sage px-6 py-3 font-medium text-graphite"
+          className="mt-6 inline-flex rounded-full bg-[#505A3D] px-6 py-3 font-medium text-[#F1EFE5] transition-colors hover:bg-[#414A32]"
         >
           Iniciar uma conversa
         </a>

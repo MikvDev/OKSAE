@@ -125,6 +125,4 @@
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
-  .hero-video { display: none; }
-  .hero { background: #050605 url("/video/forest-poster.jpg") center / cover no-repeat; }
 }
