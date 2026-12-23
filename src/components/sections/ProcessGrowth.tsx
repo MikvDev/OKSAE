@@ -16,63 +16,65 @@ const stages = [
   { label: "Florescimento", stage: 3 },
 ] as const;
 
-/** Planta em quatro estágios: a mesma planta, crescendo. */
+/** Planta em quatro estágios, desenhada no estilo da referência: folhas
+ *  verdes e brilhantes sobre um montinho de terra. */
 function PlantStage({ stage }: { stage: number }) {
-  const glass = `url(#leafGlass-${stage})`;
+  const leaf = `url(#leafGlass-${stage})`;
+  const stem = "#7d8a50";
   return (
     <svg viewBox="0 0 200 240" className="h-full w-full" aria-hidden="true">
       <defs>
         <linearGradient id={`leafGlass-${stage}`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#b4c09a" stopOpacity="0.85" />
-          <stop offset="55%" stopColor="#7d8a50" stopOpacity="0.7" />
-          <stop offset="100%" stopColor="#3a4426" stopOpacity="0.9" />
+          <stop offset="0%" stopColor="#c6d3a4" />
+          <stop offset="50%" stopColor="#8fa05c" />
+          <stop offset="100%" stopColor="#505A3D" />
         </linearGradient>
-        <radialGradient id="seedGlass" cx="35%" cy="30%" r="75%">
-          <stop offset="0%" stopColor="#e6ead4" stopOpacity="0.9" />
-          <stop offset="50%" stopColor="#7d8a50" stopOpacity="0.85" />
-          <stop offset="100%" stopColor="#1f2416" stopOpacity="0.95" />
-        </radialGradient>
       </defs>
 
-      {/* Solo */}
-      <ellipse cx="100" cy="222" rx="70" ry="6" fill="#a4aa91" opacity="0.12" />
+      {/* Montinho de terra */}
+      <path
+        d="M44 226 C 60 210, 82 206, 100 207 C 118 206, 140 210, 156 226 Z"
+        fill="#6b5444"
+      />
 
-      {/* Semente */}
+      {/* Estágio 1: broto curvado saindo da terra */}
       {stage === 0 && (
-        <g>
-          <ellipse cx="100" cy="200" rx="18" ry="24" fill="url(#seedGlass)" stroke="#b4c09a" strokeOpacity="0.5" />
-          <ellipse cx="94" cy="190" rx="5" ry="8" fill="#ffffff" opacity="0.25" />
-        </g>
+        <path
+          d="M100 212 C 100 196, 98 184, 92 178 C 84 170, 74 174, 78 184"
+          fill="none"
+          stroke={stem}
+          strokeWidth="4"
+          strokeLinecap="round"
+        />
       )}
 
-      {/* Raízes: semente germinando */}
+      {/* Estágio 2: duas folhinhas */}
       {stage === 1 && (
         <g>
-          <ellipse cx="100" cy="182" rx="14" ry="19" fill="url(#seedGlass)" stroke="#b4c09a" strokeOpacity="0.5" />
-          <path d="M100 196 C 98 206, 92 214, 84 226" fill="none" stroke="#a4aa91" strokeWidth="1.6" strokeLinecap="round" />
-          <path d="M100 198 C 102 208, 108 216, 118 228" fill="none" stroke="#a4aa91" strokeWidth="1.6" strokeLinecap="round" />
-          <path d="M99 204 C 96 212, 94 220, 96 232" fill="none" stroke="#a4aa91" strokeWidth="1.2" strokeLinecap="round" opacity="0.7" />
+          <path d="M100 212 C 100 196, 102 182, 98 170" fill="none" stroke={stem} strokeWidth="3.5" strokeLinecap="round" />
+          <path d="M100 176 C 86 164, 74 160, 70 150 C 84 146, 96 156, 100 176 Z" fill={leaf} />
+          <path d="M99 170 C 110 158, 120 150, 128 140 C 136 152, 122 168, 99 170 Z" fill={leaf} />
         </g>
       )}
 
-      {/* Crescimento: broto com caule e duas folhas */}
+      {/* Estágio 3: caule mais alto e quatro folhas */}
       {stage === 2 && (
         <g>
-          <path d="M100 216 L100 150" fill="none" stroke="#a4aa91" strokeWidth="2" strokeLinecap="round" />
-          <path d="M100 160 C 84 150, 70 140, 66 122 C 86 122, 98 138, 100 160 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
-          <path d="M100 150 C 116 140, 130 130, 134 112 C 114 112, 102 128, 100 150 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
+          <path d="M100 212 L100 150" fill="none" stroke={stem} strokeWidth="4" strokeLinecap="round" />
+          <path d="M100 162 C 80 156, 62 140, 58 112 C 84 110, 102 132, 100 162 Z" fill={leaf} />
+          <path d="M100 150 C 116 140, 136 124, 142 96 C 118 98, 102 118, 100 150 Z" fill={leaf} />
         </g>
       )}
 
-      {/* Florescimento: planta desenvolvida, folhas abertas */}
+      {/* Estágio 4: planta desenvolvida, com folhas abertas */}
       {stage === 3 && (
         <g>
-          <path d="M100 216 L100 98" fill="none" stroke="#a4aa91" strokeWidth="2.2" strokeLinecap="round" />
-          <path d="M100 190 C 76 184, 60 170, 56 150 C 80 152, 96 166, 100 190 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
-          <path d="M100 190 C 124 184, 140 170, 144 150 C 120 152, 104 166, 100 190 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
-          <path d="M100 160 C 80 150, 74 132, 78 110 C 96 120, 102 140, 100 160 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
-          <path d="M100 150 C 120 140, 126 122, 122 100 C 104 110, 98 130, 100 150 Z" fill={glass} stroke="#b4c09a" strokeOpacity="0.45" />
-          <circle cx="100" cy="88" r="9" fill="url(#seedGlass)" stroke="#b4c09a" strokeOpacity="0.5" />
+          <path d="M100 212 L100 84" fill="none" stroke={stem} strokeWidth="4.5" strokeLinecap="round" />
+          <path d="M100 186 C 78 182, 60 168, 56 146 C 80 150, 98 164, 100 186 Z" fill={leaf} />
+          <path d="M100 176 C 122 172, 140 158, 144 136 C 120 140, 102 154, 100 176 Z" fill={leaf} />
+          <path d="M100 142 C 82 138, 74 122, 76 100 C 94 106, 102 122, 100 142 Z" fill={leaf} />
+          <path d="M100 130 C 118 124, 124 108, 126 86 C 108 92, 100 108, 100 130 Z" fill={leaf} />
+          <path d="M100 88 C 92 74, 94 60, 102 48 C 108 62, 106 76, 100 88 Z" fill={leaf} />
         </g>
       )}
     </svg>
