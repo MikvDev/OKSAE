@@ -1,4 +1,4 @@
-import { site } from "@/data/site";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -6,16 +6,20 @@ export default function Hero() {
       id="topo"
       className="hero relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#050605] text-ivory"
     >
-      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-[-8%] z-0 flex w-[68%] items-center justify-center">
-        <div className="hero-glass-sculpture">
-          <div className="hero-glass-sculpture__inner" />
-          <div className="hero-glass-sculpture__reflection" />
-        </div>
+      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-[-7%] z-0 flex w-[66%] items-center justify-center">
+        <Image
+          src="/images/oksae-organic-glass.webp"
+          alt=""
+          fill
+          priority
+          sizes="(max-width: 768px) 100vw, 66vw"
+          className="object-contain object-center"
+        />
       </div>
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.97)_30%,rgb(5_6_5/.76)_56%,rgb(5_6_5/.18)_100%),linear-gradient(0deg,#050605_0%,transparent_55%)]"
+        className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.97)_30%,rgb(5_6_5/.76)_56%,rgb(5_6_5/.12)_100%),linear-gradient(0deg,#050605_0%,transparent_55%)]"
       />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-width)] flex-1 flex-col justify-center px-[var(--page-padding)] pb-24 pt-36">
