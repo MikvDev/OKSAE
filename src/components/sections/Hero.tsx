@@ -1,24 +1,13 @@
+import ShaderBackground from "@/components/ui/ShaderBackground";
+
 export default function Hero() {
   return (
     <section
       id="topo"
       className="hero relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-graphite text-ivory"
     >
-      {/* Fundo em vídeo. Com prefers-reduced-motion, o CSS troca por um poster estático. */}
-      <video
-        className="hero-video absolute inset-0 -z-10 h-full w-full object-cover"
-        autoPlay
-        muted
-        loop
-        playsInline
-        preload="auto"
-        poster="/video/forest-poster.jpg"
-        aria-hidden="true"
-        tabIndex={-1}
-      >
-        <source src="/video/forest.webm" type="video/webm" />
-        <source src="/video/forest.mp4" type="video/mp4" />
-      </video>
+      {/* Fundo animado em WebGL (shader) no lugar do vídeo. */}
+      <ShaderBackground className="absolute inset-0 -z-10 h-full w-full" />
 
       {/* Véu e degradê para garantir contraste do texto sobre a floresta */}
       <div

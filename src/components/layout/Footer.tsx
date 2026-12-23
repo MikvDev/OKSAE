@@ -1,4 +1,4 @@
-import BrandMark from "@/components/ui/BrandMark";
+import Logo from "@/components/ui/Logo";
 import { site } from "@/data/site";
 
 export default async function Footer() {
@@ -9,10 +9,7 @@ export default async function Footer() {
     <footer className="bg-graphite text-ivory">
       <div className="mx-auto flex max-w-[var(--container-width)] flex-col gap-10 px-[var(--page-padding)] py-16 md:flex-row md:items-start md:justify-between">
         <div className="flex flex-col gap-4">
-          <div className="flex items-center gap-3">
-            <BrandMark className="h-7 w-7 text-sage" />
-            <span className="font-medium">{site.brandName}</span>
-          </div>
+          <Logo />
           <p className="font-editorial text-[1.25rem] italic text-sage">
             {site.signature}
           </p>

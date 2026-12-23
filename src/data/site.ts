@@ -7,7 +7,7 @@
  * - socials: redes sociais. Vazio por padrão; adicione quando existirem.
  */
 export const site = {
-  brandName: "Huebry",
+  brandName: "Oksae",
   description:
     "Design, desenvolvimento e experiências digitais com propósito.",
   signature: "crie. desenvolva. explore.",
