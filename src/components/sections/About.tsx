@@ -4,15 +4,7 @@ export default function About() {
   return (
     <section id="sobre" className="relative overflow-hidden bg-graphite py-32 text-ivory md:py-44">
       <div aria-hidden="true" className="about-glow" />
-      {/* Metade esquerda do símbolo da marca, como marca d'água atrás da seção. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src="/logo.svg"
-        alt=""
-        aria-hidden="true"
-        className="pointer-events-none absolute left-[-14%] top-1/2 z-0 w-[min(80vw,760px)] -translate-y-1/2 opacity-[0.1] [clip-path:inset(0_50%_0_0)] md:left-[-8%]"
-      />
-      <div className="relative z-10 mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
+      <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="grid gap-12 md:grid-cols-12 md:items-center">
           <div className="md:col-span-5">
             
