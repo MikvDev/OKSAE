@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import BrandMark from "@/components/ui/BrandMark";
+import ButtonAnimatedGradient from "@/components/ui/ButtonAnimatedGradient";
 import LiquidGlassFilter from "@/components/ui/LiquidGlassFilter";
 import { site } from "@/data/site";
 
@@ -42,12 +43,7 @@ export default function Navbar() {
         </ul>
 
         <div className="hidden md:block">
-          <a
-            href={site.contactUrl}
-            className="rounded-full bg-[#505A3D] px-5 py-2.5 text-[var(--text-small)] font-medium text-[#F1EFE5] transition-colors hover:bg-[#414A32]"
-          >
-            Iniciar uma conversa
-          </a>
+          <ButtonAnimatedGradient href={site.contactUrl} label="Iniciar uma conversa" compact />
         </div>
 
         <button

@@ -8,6 +8,7 @@ type ButtonAnimatedGradientProps = {
   label?: string;
   external?: boolean;
   className?: string;
+  compact?: boolean;
 };
 
 /**
@@ -18,6 +19,7 @@ export default function ButtonAnimatedGradient({
   label = "Explore",
   external = false,
   className = "",
+  compact = false,
 }: ButtonAnimatedGradientProps) {
   const externalProps = external
     ? { target: "_blank", rel: "noopener noreferrer" }
@@ -33,7 +35,9 @@ export default function ButtonAnimatedGradient({
       <a
         href={href}
         {...externalProps}
-        className="relative inline-flex overflow-hidden rounded-full border border-ivory/25 px-8 py-4 text-xs font-semibold tracking-wider text-ivory transition-all duration-300 hover:border-transparent hover:text-[#f4efe6]"
+        className={`relative inline-flex overflow-hidden rounded-full border border-ivory/25 font-semibold tracking-wider text-ivory transition-all duration-300 hover:border-transparent hover:text-[#f4efe6] ${
+          compact ? "px-5 py-2.5 text-[var(--text-small)]" : "px-8 py-4 text-xs"
+        }`}
       >
         {/* Gradiente deslizando */}
         <motion.span
