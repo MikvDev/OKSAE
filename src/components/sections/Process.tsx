@@ -4,7 +4,7 @@ import { processSteps } from "@/data/process";
 
 export default function Process() {
   return (
-    <section id="processo" className="bg-[#050605] py-28 text-ivory md:py-36">
+    <section id="processo" className="bg-graphite py-28 text-ivory md:py-36">
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div>

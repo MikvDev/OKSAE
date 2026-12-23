@@ -5,7 +5,7 @@ import { services } from "@/data/services";
 
 export default function Services() {
   return (
-    <section id="servicos" className="relative overflow-hidden bg-[#090b0a] py-28 text-ivory md:py-40">
+    <section id="servicos" className="relative overflow-hidden bg-graphite py-28 text-ivory md:py-40">
       <div aria-hidden="true" className="services-orb" />
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="grid gap-12 md:grid-cols-12">

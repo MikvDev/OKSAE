@@ -11,7 +11,7 @@ export default function Hero() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-graphite via-graphite/50 to-graphite/30"
+        className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-graphite/90 via-graphite/40 to-graphite/15"
       />
 
       <div className="relative z-10 mx-auto w-full max-w-[var(--container-width)] px-[var(--page-padding)] pb-28 pt-40">

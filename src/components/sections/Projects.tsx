@@ -7,7 +7,7 @@ const artStyles = ["project-art--one", "project-art--two", "project-art--three"]
 
 export default function Projects() {
   return (
-    <section id="projetos" className="bg-[#050605] py-28 text-ivory md:py-40">
+    <section id="projetos" className="bg-graphite py-28 text-ivory md:py-40">
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div>

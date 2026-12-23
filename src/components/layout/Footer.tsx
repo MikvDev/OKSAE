@@ -7,7 +7,7 @@ export default async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#050605] text-ivory">
+    <footer className="bg-graphite text-ivory">
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)] pb-10 pt-16">
         <div className="grid gap-12 border-b border-ivory/15 pb-16 md:grid-cols-12">
           <div className="md:col-span-6">
