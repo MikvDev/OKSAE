@@ -1,0 +1,75 @@
+{
+  "captures": [
+    {
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\vp-nav.png",
+      "size": [
+        754,
+        440
+      ],
+      "navRes": {
+        "label": "NAVBAR (754x440 viewport)",
+        "searchWindow": "31,28..71,68",
+        "inkPx": 277,
+        "corePx": 136,
+        "corePct": 49.1,
+        "inkBBox": "37,34..64,61 (28x28)",
+        "inkLumALL": 0.20255171122039523,
+        "inkLumCORE": 0.23116118824869328,
+        "bgDominant": "#a4a088",
+        "bgPx": 323,
+        "bgLum": 0.34811698181982403,
+        "designIntent": 4.071,
+        "renderedVsBg_ALL": 1.576,
+        "renderedVsBg_CORE": 1.416
+      }
+    },
+    {
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\vp-foot.png",
+      "size": [
+        754,
+        5903
+      ],
+      "docPos": {
+        "marks": [
+          {
+            "inFooter": false,
+            "dx": 37,
+            "dy": 34,
+            "w": 28,
+            "h": 28
+          },
+          {
+            "inFooter": true,
+            "dx": 37.7,
+            "dy": 5600.6,
+            "w": 28,
+            "h": 28
+          }
+        ],
+        "docH": 5883,
+        "innerW": 754
+      },
+      "footRes": {
+        "label": "FOOTER (754x5903 viewport)",
+        "searchWindow": "32,5595..72,5635",
+        "inkPx": 0,
+        "corePx": 0,
+        "corePct": 0,
+        "inkBBox": null,
+        "inkLumALL": null,
+        "inkLumCORE": null,
+        "bgDominant": "#242824",
+        "bgPx": 760,
+        "bgLum": 0.020200264859209525,
+        "designIntent": 4.071,
+        "renderedVsBg_ALL": null,
+        "renderedVsBg_CORE": null
+      }
+    }
+  ],
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}

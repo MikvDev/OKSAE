@@ -1,0 +1,65 @@
+{
+  "colors": {
+    "logoGreen": "#7d8a50",
+    "sage": "#a4aa91",
+    "ivory": "#f1eee5",
+    "graphite": "#222722",
+    "white": "#ffffff"
+  },
+  "rows": [
+    {
+      "name": "logo green on ivory page",
+      "fg": "logoGreen #7d8a50",
+      "bg": "ivory #f1eee5",
+      "ratio": 3.219042674753679,
+      "uiPass": true,
+      "textPass": false
+    },
+    {
+      "name": "logo green on graphite footer/navbar",
+      "fg": "logoGreen #7d8a50",
+      "bg": "graphite #222722",
+      "ratio": 4.070898572623644,
+      "uiPass": true,
+      "textPass": false
+    },
+    {
+      "name": "logo green on white",
+      "fg": "logoGreen #7d8a50",
+      "bg": "white #ffffff",
+      "ratio": 3.7345125994817314,
+      "uiPass": true,
+      "textPass": false
+    },
+    {
+      "name": "sage (current caller color) on ivory",
+      "fg": "sage #a4aa91",
+      "bg": "ivory #f1eee5",
+      "ratio": 2.0717476849794867,
+      "uiPass": false,
+      "textPass": false
+    },
+    {
+      "name": "sage (current caller color) on graphite",
+      "fg": "sage #a4aa91",
+      "bg": "graphite #222722",
+      "ratio": 6.325285808150476,
+      "uiPass": true,
+      "textPass": true
+    },
+    {
+      "name": "sage on white",
+      "fg": "sage #a4aa91",
+      "bg": "white #ffffff",
+      "ratio": 2.4034996159518247,
+      "uiPass": false,
+      "textPass": false
+    }
+  ],
+  "key": {
+    "logoGreen_on_ivory": 3.219042674753679,
+    "logoGreen_on_graphite": 4.070898572623644,
+    "sage_on_ivory": 2.0717476849794867,
+    "sage_on_graphite": 6.325285808150476
+  }
+}

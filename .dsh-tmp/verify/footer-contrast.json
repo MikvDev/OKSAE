@@ -1,0 +1,47 @@
+{
+  "footerPosition": {
+    "marks": [
+      {
+        "inFooter": false,
+        "vx": 37,
+        "vy": 34,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50"
+      },
+      {
+        "inFooter": true,
+        "vx": 37.7,
+        "vy": 339.6,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50"
+      }
+    ],
+    "scrollY": 5261,
+    "innerH": 440,
+    "innerW": 754,
+    "footerBg": "rgb(34, 39, 34)"
+  },
+  "documentPositions": [
+    {
+      "inFooter": false,
+      "dx": 37,
+      "dy": 34,
+      "w": 28,
+      "h": 28
+    },
+    {
+      "inFooter": true,
+      "dx": 37.7,
+      "dy": 5600.6,
+      "w": 28,
+      "h": 28
+    }
+  ],
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}

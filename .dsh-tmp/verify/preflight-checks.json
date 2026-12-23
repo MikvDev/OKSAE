@@ -1,0 +1,57 @@
+[
+  {
+    "name": "CHECK 2: stipple-trace regression",
+    "pass": false,
+    "detail": [
+      "attachment: {\"bytes\":15968,\"path\":154,\"rect\":0,\"circle\":0,\"image\":0,\"doctype\":1,\"black\":1,\"ptWidth\":2,\"viewBox\":\"0 0 2048.000000 2048.000000\"}",
+      "logo.svg  : {\"bytes\":15968,\"path\":154,\"rect\":0,\"circle\":0,\"ellipse\":0,\"poly\":0,\"g\":1,\"image\":0,\"doctype\":1,\"black\":1,\"ptWidth\":2,\"viewBox\":\"0 0 2048.000000 2048.000000\",\"width\":\"2048.000000pt\",\"height\":\"2048.000000pt\",\"hexColors\":[\"#000000\"],\"urlRefs\":0,\"hrefRefs\":0}",
+      "logo.svg total drawable elements = 154",
+      "  FAIL path count sane: logo=154 vs attachment=154 (need < 77)",
+      "  FAIL total drawable elements <= 60 (got 154); brief targets a tidy file",
+      "  FAIL no #000000 in logo.svg (got 1)",
+      "  ok   no <image> in logo.svg (got 0)",
+      "  FAIL no <!DOCTYPE> in logo.svg (got 1)",
+      "  FAIL no width in \"pt\" (got 2)",
+      "  ok   self-contained: no href/url() refs (href=0 url=0)",
+      "  ok   at most one hex color in logo.svg (got [\"#000000\"])",
+      "  ok   viewBox numeric and square-ish: \"0 0 2048.000000 2048.000000\"",
+      "  ok   viewBox tight/square: 2048x2048",
+      "  FAIL logo.svg is not a byte-copy of the attachment"
+    ],
+    "metrics": {
+      "attachment": {
+        "bytes": 15968,
+        "path": 154,
+        "rect": 0,
+        "circle": 0,
+        "image": 0,
+        "doctype": 1,
+        "black": 1,
+        "ptWidth": 2,
+        "viewBox": "0 0 2048.000000 2048.000000"
+      },
+      "logo": {
+        "bytes": 15968,
+        "path": 154,
+        "rect": 0,
+        "circle": 0,
+        "ellipse": 0,
+        "poly": 0,
+        "g": 1,
+        "image": 0,
+        "doctype": 1,
+        "black": 1,
+        "ptWidth": 2,
+        "viewBox": "0 0 2048.000000 2048.000000",
+        "width": "2048.000000pt",
+        "height": "2048.000000pt",
+        "hexColors": [
+          "#000000"
+        ],
+        "urlRefs": 0,
+        "hrefRefs": 0
+      },
+      "totalElements": 154
+    }
+  }
+]

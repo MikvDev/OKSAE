@@ -1,0 +1,22 @@
+
+> site@0.1.0 dev
+> next dev -p 3111
+
+▲ Next.js 16.5.3 (Turbopack)
+- Local:         http://localhost:3111
+- Network:       http://192.168.1.102:3111
+✓ Ready in 6.6s
+⚠ Warning: Next.js ignored pnpm-lock.yaml in C:\Users\ResTIC55\Documents because it is outside the current Git repository (C:\Users\ResTIC55\Documents\OKSAE).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 360ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          13624
+- Dir:          C:\Users\ResTIC55\Documents\OKSAE
+- Log:          .next\dev\logs\next-development.log
+
+You can access the existing server at http://localhost:3000,
+or run taskkill /PID 13624 /F to stop it and start a new one.
+[?25h

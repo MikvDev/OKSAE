@@ -1,0 +1,92 @@
+{
+  "marks": [
+    {
+      "idx": 0,
+      "ariaLabel": "OKSAE",
+      "section": "header",
+      "divClass": "h-7 w-7 text-sage",
+      "divRect": {
+        "x": 37,
+        "y": 34,
+        "w": 28,
+        "h": 28
+      },
+      "svgRect": {
+        "x": 37,
+        "y": 34,
+        "w": 28,
+        "h": 28
+      },
+      "divCS": {
+        "display": "flex",
+        "width": "28px",
+        "height": "28px",
+        "flex": "0 1 auto",
+        "minWidth": "auto",
+        "overflow": "visible"
+      },
+      "svgCS": {
+        "width": "28px",
+        "height": "28px",
+        "display": "block",
+        "visibility": "visible"
+      },
+      "svgAttrs": {
+        "w": null,
+        "h": null,
+        "viewBox": "140.5 140.5 1651 1651",
+        "style": "width:100%;height:100%;display:block"
+      },
+      "parentTag": "A",
+      "parentClass": "flex items-center gap-3 font-medium",
+      "circleStroke": "#7d8a50",
+      "pathFill": "none",
+      "maskFound": true,
+      "treePathLen": 3791
+    },
+    {
+      "idx": 1,
+      "ariaLabel": "OKSAE",
+      "section": "footer",
+      "divClass": "h-7 w-7 text-sage",
+      "divRect": {
+        "x": 37.7,
+        "y": 5500.7,
+        "w": 28,
+        "h": 28
+      },
+      "svgRect": {
+        "x": 37.7,
+        "y": 5500.7,
+        "w": 28,
+        "h": 28
+      },
+      "divCS": {
+        "display": "flex",
+        "width": "28px",
+        "height": "28px",
+        "flex": "0 1 auto",
+        "minWidth": "auto",
+        "overflow": "visible"
+      },
+      "svgCS": {
+        "width": "28px",
+        "height": "28px",
+        "display": "block",
+        "visibility": "visible"
+      },
+      "svgAttrs": {
+        "w": null,
+        "h": null,
+        "viewBox": "140.5 140.5 1651 1651",
+        "style": "width:100%;height:100%;display:block"
+      },
+      "parentTag": "DIV",
+      "parentClass": "flex items-center gap-3",
+      "circleStroke": "#7d8a50",
+      "pathFill": "none",
+      "maskFound": true,
+      "treePathLen": 3791
+    }
+  ]
+}

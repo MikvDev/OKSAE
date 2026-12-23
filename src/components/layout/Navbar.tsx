@@ -24,8 +24,8 @@ export default function Navbar() {
         className="liquid-glass mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between rounded-full pl-5 pr-2 md:pl-6"
       >
         <a href="#topo" className="flex items-center gap-3 font-medium">
-          <BrandMark className="h-7 w-7 text-sage" />
-          <span className="font-primary text-[0.9375rem] font-medium">{site.brandName}</span>
+          <BrandMark className="h-9 w-9 text-sage" />
+          <span className="font-primary text-[1.5rem] font-medium">{site.brandName}</span>
         </a>
 
         <ul className="hidden items-center gap-8 text-[var(--text-small)] md:flex">

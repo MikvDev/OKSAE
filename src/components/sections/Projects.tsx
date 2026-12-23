@@ -11,7 +11,7 @@ export default function Projects() {
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="mb-5 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">02 / Explorações</p>
+            
             <SectionHeading eyebrow="" title="Projetos em construção" />
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-ivory/50">
@@ -28,7 +28,7 @@ export default function Projects() {
                   {index === 0 ? (
                     <div className="relative z-10 flex h-64 w-44 -rotate-6 flex-col rounded-[2rem] border border-white/40 bg-[#111b17] p-3 shadow-2xl transition-transform duration-700 group-hover:-rotate-2 group-hover:scale-105">
                       <div className="mb-4 h-2 w-12 self-center rounded-full bg-white/20" />
-                      <div className="font-label text-[9px] text-white/55">OKSAE / DIGITAL</div>
+                      <div className="font-label text-[9px] text-white/55">OKSAE / Design</div>
                       <div className="mt-auto font-editorial text-3xl italic leading-none text-white">Ideas<br />take root.</div>
                       <div className="mt-5 h-16 rounded-xl border border-white/15 bg-white/10" />
                     </div>

@@ -10,7 +10,7 @@ export default function Services() {
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <p className="mb-5 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">03 / Como podemos ajudar</p>
+            
             <SectionHeading eyebrow="" title="Boas ideias merecem crescer." description="Do primeiro esboço à experiência final, construímos cada etapa com intenção." />
           </div>
           <div className="md:col-span-6 md:col-start-7">

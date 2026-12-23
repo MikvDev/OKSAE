@@ -1,0 +1,146 @@
+{
+  "url": "http://127.0.0.1:3111/",
+  "cssReadiness": {
+    "linkCount": 1,
+    "info": [
+      {
+        "href": "0m19x_9luknlr.css",
+        "rules": 58
+      }
+    ],
+    "bodyFont": "Poppins, ui-sans-serif, system-ui, sans-serif",
+    "markHeight": "28px",
+    "readyState": "complete",
+    "allRulesLoaded": true,
+    "poppins": true
+  },
+  "geometry": [
+    {
+      "inFooter": false,
+      "x": 37,
+      "y": 34,
+      "w": 28,
+      "h": 28,
+      "stroke": "#7d8a50",
+      "disc": {
+        "bg": "rgb(34, 39, 34)",
+        "opacity": "1",
+        "pos": "absolute",
+        "radius": "999px"
+      }
+    },
+    {
+      "inFooter": true,
+      "x": 37.7,
+      "y": 5600.6,
+      "w": 28,
+      "h": 28,
+      "stroke": "#7d8a50",
+      "disc": null
+    }
+  ],
+  "marks": [
+    {
+      "where": "navbar",
+      "geo": {
+        "inFooter": false,
+        "x": 37,
+        "y": 34,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50",
+        "disc": {
+          "bg": "rgb(34, 39, 34)",
+          "opacity": "1",
+          "pos": "absolute",
+          "radius": "999px"
+        }
+      },
+      "analysis": {
+        "box": [
+          37,
+          34,
+          28,
+          28
+        ],
+        "detectedInkPx": 784,
+        "coreInkPx": 0,
+        "coreFraction": 0,
+        "designIntent": {
+          "inkLum": 0.23116118824869328,
+          "bgLum": 0.01906612464861494,
+          "ratio": 4.070898572623644
+        },
+        "renderedInkLumMedian_ALL": 0.36720177837979723,
+        "renderedInkLumMedian_CORE": null,
+        "renderedDiscLumMedian": null,
+        "discPx": 0,
+        "renderedRatio_ALL": null,
+        "renderedRatio_CORE": null,
+        "renderedInkLumP5": 0.3559736587670235,
+        "renderedInkLumP95": 0.372192664469498
+      },
+      "surroundings": {
+        "n": 1800,
+        "min": 0.3016957558020907,
+        "p5": 0.3187467668886398,
+        "p25": 0.3462881116395333,
+        "med": 0.3661335819007346,
+        "p75": 0.3707952596677821,
+        "p95": 0.372192664469498,
+        "max": 0.372192664469498
+      }
+    },
+    {
+      "where": "footer",
+      "geo": {
+        "inFooter": true,
+        "x": 37.7,
+        "y": 5600.6,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50",
+        "disc": null
+      },
+      "analysis": {
+        "box": [
+          37,
+          5600,
+          29,
+          29
+        ],
+        "detectedInkPx": 0,
+        "coreInkPx": 0,
+        "coreFraction": 0,
+        "designIntent": {
+          "inkLum": 0.23116118824869328,
+          "bgLum": 0.01906612464861494,
+          "ratio": 4.070898572623644
+        },
+        "renderedInkLumMedian_ALL": null,
+        "renderedInkLumMedian_CORE": null,
+        "renderedDiscLumMedian": 0.018193649464045968,
+        "discPx": 841,
+        "renderedRatio_ALL": null,
+        "renderedRatio_CORE": null,
+        "renderedInkLumP5": null,
+        "renderedInkLumP95": null
+      },
+      "surroundings": {
+        "n": 1869,
+        "min": 0.01729140898036075,
+        "p5": 0.01750753310976628,
+        "p25": 0.017975871212567582,
+        "med": 0.018193649464045968,
+        "p75": 0.018193649464045968,
+        "p95": 0.018841765205763337,
+        "max": 0.018841765205763337
+      }
+    }
+  ],
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}

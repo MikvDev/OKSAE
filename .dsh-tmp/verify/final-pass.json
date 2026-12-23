@@ -1,0 +1,181 @@
+{
+  "checks": {
+    "oracle3000": {
+      "status": 200,
+      "bytes": 73500,
+      "r792": 2,
+      "tree": 3,
+      "brand": 6,
+      "googleapis": 0,
+      "oksae": 10,
+      "backing": 1,
+      "errorOverlay": 0
+    },
+    "check2": {
+      "status": 200,
+      "bytes": 66525,
+      "r792": 2,
+      "tree": 3,
+      "evenodd": 2,
+      "brand": 6,
+      "roleImg": 2,
+      "ariaOksae": 2,
+      "dasharray": 3,
+      "reduced": 3,
+      "googleapis": 0,
+      "tightVB": 2,
+      "oksae": 10,
+      "backingDisc": 17,
+      "pass": true
+    },
+    "check5": {
+      "googleapis": 0,
+      "pass": true
+    },
+    "cssReadiness": {
+      "links": 1,
+      "allLoaded": true,
+      "bodyFont": "Poppins, ui-sans-serif, system-ui, sans-serif",
+      "ready": "complete"
+    },
+    "check4": {
+      "reducedRuleInHtml": 3,
+      "dasharrayInHtml": 3,
+      "reduced": {
+        "ink": 0,
+        "disc": 40,
+        "glass": 574,
+        "other": 475,
+        "inkLum": null,
+        "discLum": 0.030806555244142598,
+        "ratio": null,
+        "img": [
+          1440,
+          900
+        ]
+      },
+      "normal": {
+        "ink": 0,
+        "disc": 41,
+        "glass": 576,
+        "other": 472,
+        "inkLum": null,
+        "discLum": 0.029110392413573386,
+        "ratio": null,
+        "img": [
+          1440,
+          900
+        ]
+      },
+      "early": {
+        "ink": 0,
+        "disc": 41,
+        "glass": 576,
+        "other": 472,
+        "inkLum": null,
+        "discLum": 0.029345346849745924,
+        "ratio": null,
+        "img": [
+          1440,
+          900
+        ]
+      },
+      "fullyDrawnUnderReducedMotion": false,
+      "pass": false
+    },
+    "footer": {
+      "docPos": {
+        "inFooter": true,
+        "dx": 37.7,
+        "dy": 5600.6,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50"
+      },
+      "capture": [
+        754,
+        5923
+      ],
+      "docH": 5883,
+      "stats": {
+        "ink": 0,
+        "disc": 797,
+        "glass": 290,
+        "other": 2,
+        "inkLum": null,
+        "discLum": 0.01906612464861494,
+        "ratio": null,
+        "img": [
+          754,
+          5923
+        ]
+      },
+      "bands": [
+        {
+          "y": [
+            34,
+            61
+          ],
+          "h": 28,
+          "px": 278
+        }
+      ],
+      "statsFromBand": {
+        "ink": 282,
+        "disc": 267,
+        "glass": 1034,
+        "other": 98,
+        "inkLum": 0.20946269415467159,
+        "discLum": 0.01906612464861494,
+        "ratio": 3.757,
+        "img": [
+          754,
+          5923
+        ]
+      }
+    }
+  },
+  "url": "http://127.0.0.1:3111/",
+  "geometry": [
+    {
+      "inFooter": false,
+      "x": 37,
+      "y": 34,
+      "w": 28,
+      "h": 28
+    },
+    {
+      "inFooter": true,
+      "x": 37.7,
+      "y": 5600.6,
+      "w": 28,
+      "h": 28
+    }
+  ],
+  "docPositions": {
+    "marks": [
+      {
+        "inFooter": false,
+        "dx": 37,
+        "dy": 34,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50"
+      },
+      {
+        "inFooter": true,
+        "dx": 37.7,
+        "dy": 5600.6,
+        "w": 28,
+        "h": 28,
+        "stroke": "#7d8a50"
+      }
+    ],
+    "docH": 5883
+  },
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}

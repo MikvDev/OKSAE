@@ -8,7 +8,7 @@ export default function Contact() {
       <div aria-hidden="true" className="contact-orb" />
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <Reveal className="relative z-10">
-          <p className="mb-7 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">05 / Próximo passo</p>
+          
           <div className="grid gap-12 md:grid-cols-12 md:items-end">
             <div className="md:col-span-8">
               <h2 className="max-w-4xl text-[clamp(3rem,7vw,6.5rem)] leading-[.96] tracking-[-.07em]">

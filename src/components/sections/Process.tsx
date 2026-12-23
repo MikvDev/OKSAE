@@ -8,7 +8,7 @@ export default function Process() {
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="mb-5 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">04 / Nosso processo</p>
+           
             <SectionHeading eyebrow="" title="Simples por natureza." />
           </div>
           <p className="max-w-xs text-sm leading-relaxed text-ivory/50">Um caminho colaborativo, transparente e pensado para chegar ao que realmente importa.</p>

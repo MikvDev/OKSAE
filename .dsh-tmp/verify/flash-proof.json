@@ -1,0 +1,59 @@
+{
+  "cssBlocked": {
+    "found": true,
+    "markRect": [
+      28,
+      28
+    ],
+    "computed": [
+      "28px",
+      "28px",
+      "flex"
+    ],
+    "svgRect": [
+      28,
+      28
+    ],
+    "spacingVar": ".25rem",
+    "sheets": 3
+  },
+  "settled": {
+    "marks": [
+      {
+        "inFooter": false,
+        "rect": [
+          28,
+          28
+        ],
+        "computed": [
+          "28px",
+          "28px",
+          "flex"
+        ],
+        "svgRect": [
+          28,
+          28
+        ]
+      },
+      {
+        "inFooter": true,
+        "rect": [
+          28,
+          28
+        ],
+        "computed": [
+          "28px",
+          "28px",
+          "flex"
+        ],
+        "svgRect": [
+          28,
+          28
+        ]
+      }
+    ],
+    "spacingVar": ".25rem",
+    "sheets": 4,
+    "readyState": "complete"
+  }
+}

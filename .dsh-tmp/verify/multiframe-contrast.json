@@ -1,0 +1,331 @@
+{
+  "frames": 8,
+  "perFrame": [
+    {
+      "i": 0,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-00.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 1,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-01.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 2,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-02.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 3,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-03.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 4,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-04.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 5,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-05.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 6,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-06.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    },
+    {
+      "i": 7,
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\mf-07.png",
+      "navbar": {
+        "bbox": {
+          "x0": 105,
+          "y0": 34,
+          "x1": 132,
+          "y1": 61,
+          "w": 28,
+          "h": 28,
+          "cx": 118.5,
+          "cy": 47.5
+        },
+        "inkPx": 260,
+        "corePct": 49.61538461538461,
+        "designIntent": 4.070898572623644,
+        "renderedVsDisc_ALL": 3.696035829423696,
+        "renderedVsDisc_CORE": 4.0051300206997436,
+        "inkLumMedianAll": 0.20946269415467159,
+        "discLum": 0.020200264859209525,
+        "surroundMed": 0.4697452987497802,
+        "look": {
+          "discPx": 267,
+          "glassPx": 1176,
+          "discAvg": "#232822",
+          "discLum": 0.020116559462324504,
+          "glassAvg": "#b8b89f",
+          "glassLum": 0.4682584107276909,
+          "discVsGlassContrast": 7.391383928445106,
+          "maxRadialJump": 0.44478229538330577
+        }
+      },
+      "footer": null
+    }
+  ],
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  },
+  "url": "http://127.0.0.1:3111/",
+  "summary": {
+    "navbar_designIntent": {
+      "n": 8,
+      "min": 4.070898572623644,
+      "med": 4.070898572623644,
+      "max": 4.070898572623644
+    },
+    "navbar_renderedVsDisc_ALL": {
+      "n": 8,
+      "min": 3.696035829423696,
+      "med": 3.696035829423696,
+      "max": 3.696035829423696
+    },
+    "navbar_renderedVsDisc_CORE": {
+      "n": 8,
+      "min": 4.0051300206997436,
+      "med": 4.0051300206997436,
+      "max": 4.0051300206997436
+    },
+    "footer_rendered": null,
+    "footer_p5": null,
+    "discVsGlass": {
+      "n": 8,
+      "min": 7.391383928445106,
+      "med": 7.391383928445106,
+      "max": 7.391383928445106
+    },
+    "maxRadialJump": {
+      "n": 8,
+      "min": 0.44478229538330577,
+      "med": 0.44478229538330577,
+      "max": 0.44478229538330577
+    },
+    "navbarSurroundMed": {
+      "n": 8,
+      "min": 0.4697452987497802,
+      "med": 0.4697452987497802,
+      "max": 0.4697452987497802
+    }
+  }
+}

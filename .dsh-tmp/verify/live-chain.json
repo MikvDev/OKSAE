@@ -1,0 +1,278 @@
+[
+  {
+    "i": 0,
+    "ariaLabel": "OKSAE",
+    "inFooter": false,
+    "inlineStyle": "display:inline-flex;align-items:center;gap:2.24px",
+    "markDisplay": "flex",
+    "markWH": [
+      "28px",
+      "28px"
+    ],
+    "svgWH": [
+      "28px",
+      "28px"
+    ],
+    "svgAttrs": {
+      "w": null,
+      "h": null
+    },
+    "chain": [
+      {
+        "tag": "DIV",
+        "cls": "h-7 w-7 text-sage",
+        "display": "flex",
+        "w": "28px",
+        "h": "28px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "rect": [
+          28,
+          28
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "A",
+        "cls": "flex items-center gap-3 font-medium",
+        "display": "flex",
+        "w": "86.5156px",
+        "h": "28px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "rect": [
+          86.5,
+          28
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "NAV",
+        "cls": "liquid-glass mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between",
+        "display": "flex",
+        "w": "707px",
+        "h": "64px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "rect": [
+          707,
+          64
+        ],
+        "position": "relative"
+      },
+      {
+        "tag": "HEADER",
+        "cls": "fixed inset-x-0 top-4 z-50 px-4 text-ivory",
+        "display": "block",
+        "w": "739px",
+        "h": "64px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "row",
+        "rect": [
+          739,
+          64
+        ],
+        "position": "fixed"
+      },
+      {
+        "tag": "BODY",
+        "cls": "flex min-h-full flex-col",
+        "display": "flex",
+        "w": "739px",
+        "h": "5783.11px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "column",
+        "rect": [
+          739,
+          5783.1
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "HTML",
+        "cls": "h-full antialiased",
+        "display": "block",
+        "w": "739px",
+        "h": "440px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "row",
+        "rect": [
+          739,
+          440
+        ],
+        "position": "static"
+      }
+    ]
+  },
+  {
+    "i": 1,
+    "ariaLabel": "OKSAE",
+    "inFooter": true,
+    "inlineStyle": "display:inline-flex;align-items:center;gap:2.24px",
+    "markDisplay": "flex",
+    "markWH": [
+      "28px",
+      "28px"
+    ],
+    "svgWH": [
+      "28px",
+      "28px"
+    ],
+    "svgAttrs": {
+      "w": null,
+      "h": null
+    },
+    "chain": [
+      {
+        "tag": "DIV",
+        "cls": "h-7 w-7 text-sage",
+        "display": "flex",
+        "w": "28px",
+        "h": "28px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "rect": [
+          28,
+          28
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "DIV",
+        "cls": "flex items-center gap-3",
+        "display": "flex",
+        "w": "663.625px",
+        "h": "28px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "rect": [
+          663.6,
+          28
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "DIV",
+        "cls": "flex flex-col gap-4",
+        "display": "flex",
+        "w": "663.625px",
+        "h": "76px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "column",
+        "rect": [
+          663.6,
+          76
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "DIV",
+        "cls": "mx-auto flex max-w-[var(--container-width)] flex-col gap-10 px-[var(--page-padding)] py-16",
+        "display": "flex",
+        "w": "739px",
+        "h": "270.719px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "column",
+        "rect": [
+          739,
+          270.7
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "FOOTER",
+        "cls": "bg-graphite text-ivory",
+        "display": "block",
+        "w": "739px",
+        "h": "346.438px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "row",
+        "rect": [
+          739,
+          346.4
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "BODY",
+        "cls": "flex min-h-full flex-col",
+        "display": "flex",
+        "w": "739px",
+        "h": "5783.11px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "column",
+        "rect": [
+          739,
+          5783.1
+        ],
+        "position": "static"
+      },
+      {
+        "tag": "HTML",
+        "cls": "h-full antialiased",
+        "display": "block",
+        "w": "739px",
+        "h": "440px",
+        "flexBasis": "auto",
+        "flexGrow": "0",
+        "flexShrink": "1",
+        "alignSelf": "auto",
+        "alignItems": "normal",
+        "flexDirection": "row",
+        "rect": [
+          739,
+          440
+        ],
+        "position": "static"
+      }
+    ]
+  }
+]

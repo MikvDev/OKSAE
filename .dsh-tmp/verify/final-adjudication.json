@@ -1,0 +1,395 @@
+{
+  "perViewport": [
+    {
+      "viewport": [
+        754,
+        900
+      ],
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\fin-754x900.png",
+      "marks": [
+        {
+          "kind": "navbar",
+          "label": "mark@51,48",
+          "window": "31,28..71,68",
+          "inkPx": 281,
+          "corePx": 136,
+          "corePct": 48.4,
+          "localBackdropIsDisc": 151,
+          "localBackdropIsGlass": 130,
+          "designIntent": 4.071,
+          "effectiveBackdrop": "#242824",
+          "effectiveBackdropPx": 224,
+          "effectiveBackdropLum": 0.020200264859209525,
+          "inkLumMedianALL": 0.20338618101976505,
+          "inkLumMedianCORE": 0.23116118824869328,
+          "renderedVsEffective_ALL": 3.609,
+          "renderedVsEffective_CORE": 4.005,
+          "perPixelRatio_min": 1.0008288661501643,
+          "perPixelRatio_p5": 1.4460405923324848,
+          "perPixelRatio_med": 2.5952155367779284,
+          "perPixelRatio_p95": 4.070898572623644,
+          "perPixelRatio_max": 4.070898572623644,
+          "localBgMedian": 0.03190026394118427,
+          "topNonInk": [
+            {
+              "hex": "#a4a488",
+              "n": 340,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a8a48c",
+              "n": 301,
+              "lum": 0.3677
+            },
+            {
+              "hex": "#242824",
+              "n": 228,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a48c",
+              "n": 145,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#a4a088",
+              "n": 89,
+              "lum": 0.3481
+            }
+          ],
+          "adjacentNonInk": [
+            {
+              "hex": "#242824",
+              "n": 224,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a488",
+              "n": 143,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a8a48c",
+              "n": 86,
+              "lum": 0.3677
+            },
+            {
+              "hex": "#a4a48c",
+              "n": 39,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#a4a08c",
+              "n": 37,
+              "lum": 0.3493
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1024,
+        900
+      ],
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\fin-1024x900.png",
+      "marks": [
+        {
+          "kind": "navbar",
+          "label": "mark@55,48",
+          "window": "35,28..75,68",
+          "inkPx": 282,
+          "corePx": 136,
+          "corePct": 48.2,
+          "localBackdropIsDisc": 151,
+          "localBackdropIsGlass": 131,
+          "designIntent": 4.071,
+          "effectiveBackdrop": "#242824",
+          "effectiveBackdropPx": 224,
+          "effectiveBackdropLum": 0.020200264859209525,
+          "inkLumMedianALL": 0.20338618101976505,
+          "inkLumMedianCORE": 0.23116118824869328,
+          "renderedVsEffective_ALL": 3.609,
+          "renderedVsEffective_CORE": 4.005,
+          "perPixelRatio_min": 1.0810800016425481,
+          "perPixelRatio_p5": 1.4458604873889827,
+          "perPixelRatio_med": 2.490376274279815,
+          "perPixelRatio_p95": 4.070898572623644,
+          "perPixelRatio_max": 4.070898572623644,
+          "localBgMedian": 0.03190026394118427,
+          "topNonInk": [
+            {
+              "hex": "#a4a088",
+              "n": 452,
+              "lum": 0.3481
+            },
+            {
+              "hex": "#a4a48c",
+              "n": 255,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#242824",
+              "n": 228,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a08c",
+              "n": 143,
+              "lum": 0.3493
+            },
+            {
+              "hex": "#a4a488",
+              "n": 132,
+              "lum": 0.3622
+            }
+          ],
+          "adjacentNonInk": [
+            {
+              "hex": "#242824",
+              "n": 224,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a088",
+              "n": 144,
+              "lum": 0.3481
+            },
+            {
+              "hex": "#a4a48c",
+              "n": 80,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#a4a488",
+              "n": 56,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a4a08c",
+              "n": 54,
+              "lum": 0.3493
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\fin-1440x900.png",
+      "marks": [
+        {
+          "kind": "navbar",
+          "label": "mark@119,48",
+          "window": "99,28..139,68",
+          "inkPx": 282,
+          "corePx": 136,
+          "corePct": 48.2,
+          "localBackdropIsDisc": 151,
+          "localBackdropIsGlass": 131,
+          "designIntent": 4.071,
+          "effectiveBackdrop": "#242824",
+          "effectiveBackdropPx": 224,
+          "effectiveBackdropLum": 0.020200264859209525,
+          "inkLumMedianALL": 0.20338618101976505,
+          "inkLumMedianCORE": 0.23116118824869328,
+          "renderedVsEffective_ALL": 3.609,
+          "renderedVsEffective_CORE": 4.005,
+          "perPixelRatio_min": 1.0659948501781045,
+          "perPixelRatio_p5": 1.4538715847285573,
+          "perPixelRatio_med": 2.490376274279815,
+          "perPixelRatio_p95": 4.070898572623644,
+          "perPixelRatio_max": 4.070898572623644,
+          "localBgMedian": 0.03190026394118427,
+          "topNonInk": [
+            {
+              "hex": "#a8a48c",
+              "n": 485,
+              "lum": 0.3677
+            },
+            {
+              "hex": "#242824",
+              "n": 228,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a488",
+              "n": 199,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a4a088",
+              "n": 94,
+              "lum": 0.3481
+            },
+            {
+              "hex": "#a8a088",
+              "n": 86,
+              "lum": 0.3524
+            }
+          ],
+          "adjacentNonInk": [
+            {
+              "hex": "#242824",
+              "n": 224,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a8a48c",
+              "n": 182,
+              "lum": 0.3677
+            },
+            {
+              "hex": "#a4a488",
+              "n": 99,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a8a088",
+              "n": 36,
+              "lum": 0.3524
+            },
+            {
+              "hex": "#a4a088",
+              "n": 25,
+              "lum": 0.3481
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "png": "C:\\Users\\ResTIC55\\Documents\\OKSAE\\.dsh-tmp\\verify\\fin-1920x1080.png",
+      "marks": [
+        {
+          "kind": "navbar",
+          "label": "mark@359,48",
+          "window": "339,28..379,68",
+          "inkPx": 281,
+          "corePx": 136,
+          "corePct": 48.4,
+          "localBackdropIsDisc": 151,
+          "localBackdropIsGlass": 130,
+          "designIntent": 4.071,
+          "effectiveBackdrop": "#242824",
+          "effectiveBackdropPx": 224,
+          "effectiveBackdropLum": 0.020200264859209525,
+          "inkLumMedianALL": 0.20338618101976505,
+          "inkLumMedianCORE": 0.23116118824869328,
+          "renderedVsEffective_ALL": 3.609,
+          "renderedVsEffective_CORE": 4.005,
+          "perPixelRatio_min": 1.0021369109084672,
+          "perPixelRatio_p5": 1.4439497518190927,
+          "perPixelRatio_med": 2.5952155367779284,
+          "perPixelRatio_p95": 4.070898572623644,
+          "perPixelRatio_max": 4.070898572623644,
+          "localBgMedian": 0.03190026394118427,
+          "topNonInk": [
+            {
+              "hex": "#a4a48c",
+              "n": 365,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#a4a08c",
+              "n": 339,
+              "lum": 0.3493
+            },
+            {
+              "hex": "#242824",
+              "n": 228,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a488",
+              "n": 131,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#a4a088",
+              "n": 129,
+              "lum": 0.3481
+            }
+          ],
+          "adjacentNonInk": [
+            {
+              "hex": "#242824",
+              "n": 224,
+              "lum": 0.0202
+            },
+            {
+              "hex": "#a4a08c",
+              "n": 176,
+              "lum": 0.3493
+            },
+            {
+              "hex": "#a4a48c",
+              "n": 139,
+              "lum": 0.3634
+            },
+            {
+              "hex": "#a4a488",
+              "n": 39,
+              "lum": 0.3622
+            },
+            {
+              "hex": "#505838",
+              "n": 11,
+              "lum": 0.0897
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "i": 0,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    },
+    {
+      "i": 1,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    },
+    {
+      "i": 2,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    },
+    {
+      "i": 3,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    },
+    {
+      "i": 4,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    },
+    {
+      "i": 5,
+      "all": 3.609,
+      "core": 4.005,
+      "bgMode": "#a8a48c"
+    }
+  ],
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "docPos": {
+    "marks": [
+      {
+        "inFooter": false,
+        "dx": 37,
+        "dy": 34,
+        "w": 28,
+        "h": 28
+      },
+      {
+        "inFooter": true,
+        "dx": 37.7,
+        "dy": 5600.6,
+        "w": 28,
+        "h": 28
+      }
+    ],
+    "docH": 5883,
+    "innerW": 754,
+    "dpr": 1
+  },
+  "navbar": {
+    "label": "NAVBAR",
+    "window": "31,28..71,68",
+    "inkPx": 282,
+    "corePx": 138,
+    "corePct": 48.9,
+    "localBackdropIsDisc": 151,
+    "localBackdropIsGlass": 131,
+    "designIntent": 4.071,
+    "effectiveBackdrop": "#b8b8a0",
+    "effectiveBackdropPx": 355,
+    "effectiveBackdropLum": 0.4700939195648788,
+    "inkLumMedianALL": 0.20946269415467159,
+    "inkLumMedianCORE": 0.23116118824869328,
+    "renderedVsEffective_ALL": 2.005,
+    "renderedVsEffective_CORE": 1.85,
+    "perPixelRatio_min": 1.0863421809844178,
+    "perPixelRatio_p5": 1.5705452410933878,
+    "perPixelRatio_med": 2.490376274279815,
+    "perPixelRatio_p95": 4.070898572623644,
+    "perPixelRatio_max": 4.070898572623644,
+    "localBgMedian": 0.03190026394118427,
+    "topNonInk": [
+      {
+        "hex": "#b8b8a0",
+        "n": 1017,
+        "lum": 0.4701
+      },
+      {
+        "hex": "#242824",
+        "n": 228,
+        "lum": 0.0202
+      },
+      {
+        "hex": "#505838",
+        "n": 11,
+        "lum": 0.0897
+      },
+      {
+        "hex": "#58603c",
+        "n": 9,
+        "lum": 0.1077
+      },
+      {
+        "hex": "#485034",
+        "n": 8,
+        "lum": 0.0736
+      }
+    ],
+    "adjacentNonInk": [
+      {
+        "hex": "#b8b8a0",
+        "n": 355,
+        "lum": 0.4701
+      },
+      {
+        "hex": "#242824",
+        "n": 224,
+        "lum": 0.0202
+      },
+      {
+        "hex": "#505838",
+        "n": 11,
+        "lum": 0.0897
+      },
+      {
+        "hex": "#58603c",
+        "n": 9,
+        "lum": 0.1077
+      },
+      {
+        "hex": "#485034",
+        "n": 8,
+        "lum": 0.0736
+      }
+    ]
+  },
+  "footer": null,
+  "cleanup": {
+    "free3111": true,
+    "leftover": [],
+    "user3000": 200
+  }
+}
