@@ -6,6 +6,8 @@ import {
   useMotionValueEvent,
   useReducedMotion,
   useScroll,
+  useTransform,
+  type MotionValue,
 } from "framer-motion";
 import { processSteps } from "@/data/process";
 
@@ -78,6 +80,35 @@ function PlantStage({ stage }: { stage: number }) {
         </g>
       )}
     </svg>
+  );
+}
+
+/** Cada planta surge aos poucos conforme o scroll avança por sua faixa. */
+function GrowStage({
+  progress,
+  start,
+  reduce,
+  children,
+}: {
+  progress: MotionValue<number>;
+  start: number;
+  reduce: boolean | null;
+  children: React.ReactNode;
+}) {
+  const grow = useTransform(progress, [start, start + 0.25], [0, 1]);
+  const scale = useTransform(grow, [0, 1], [0.55, 1]);
+  const y = useTransform(grow, [0, 1], [24, 0]);
+  return (
+    <motion.div
+      className="h-full w-full origin-bottom"
+      style={
+        reduce
+          ? undefined
+          : { opacity: grow, scale, y }
+      }
+    >
+      {children}
+    </motion.div>
   );
 }
 
@@ -181,17 +212,13 @@ export default function ProcessGrowth() {
                     </p>
 
                     <div className="mx-auto mt-8 h-56 w-44">
-                      <motion.div
-                        className="h-full w-full"
-                        initial={false}
-                        animate={{
-                          opacity: isActive ? 1 : isPast ? 0.75 : 0.25,
-                          scale: reduce ? 1 : isActive ? 1 : 0.94,
-                        }}
-                        transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+                      <GrowStage
+                        progress={scrollYProgress}
+                        start={index * 0.2}
+                        reduce={reduce}
                       >
                         <PlantStage stage={stages[index].stage} />
-                      </motion.div>
+                      </GrowStage>
                     </div>
                   </motion.article>
                 </li>
