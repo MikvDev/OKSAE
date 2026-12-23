@@ -120,7 +120,7 @@ export default function ProcessGrowth() {
   // Progresso acompanha o scroll do visitante (sem loop automático).
   const { scrollYProgress } = useScroll({
     target: ref,
-    offset: ["start 0.75", "end 0.6"],
+    offset: ["start 0.3", "end 0.7"],
   });
 
   useMotionValueEvent(scrollYProgress, "change", (value) => {
@@ -177,7 +177,7 @@ export default function ProcessGrowth() {
             />
           </div>
 
-          <ol className="relative grid gap-14 pl-8 md:grid-cols-4 md:gap-6 md:pl-0">
+          <ol className="relative grid gap-14 pl-8 md:grid-cols-4 md:gap-6 md:pl-0 md:pt-10">
             {processSteps.map((step, index) => {
               const isActive = index === shown;
               const isPast = index < shown;
@@ -200,9 +200,6 @@ export default function ProcessGrowth() {
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                     className="flex flex-col"
                   >
-                    <span className="font-label text-xs text-sage">
-                      {step.number} <span className="text-ivory/25">/ 04</span>
-                    </span>
                     <span className="mt-3 font-label text-[10px] uppercase tracking-[0.2em] text-mineral">
                       {stages[index].label}
                     </span>

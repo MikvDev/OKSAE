@@ -36,7 +36,7 @@ export default function ButtonAnimatedGradient({
         href={href}
         {...externalProps}
         className={`relative inline-flex overflow-hidden rounded-full border border-ivory/25 font-semibold tracking-wider text-ivory transition-all duration-300 hover:border-transparent hover:text-[#f4efe6] ${
-          compact ? "px-5 py-2.5 text-[var(--text-small)]" : "px-8 py-4 text-xs"
+          compact ? "px-3.5 py-1.5 text-[0.68rem]" : "px-8 py-4 text-xs"
         }`}
       >
         {/* Gradiente deslizando */}
