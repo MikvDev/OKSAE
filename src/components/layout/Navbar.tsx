@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import BrandMark from "@/components/ui/BrandMark";
+import LiquidGlassFilter from "@/components/ui/LiquidGlassFilter";
 import { site } from "@/data/site";
 
 export default function Navbar() {
@@ -16,10 +17,12 @@ export default function Navbar() {
         Pular para o conteúdo
       </a>
 
-      {/* Barra flutuante em efeito acrílico */}
+      <LiquidGlassFilter />
+
+      {/* Barra flutuante em vidro líquido */}
       <nav
         aria-label="Principal"
-        className="acrylic mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between rounded-full pl-5 pr-2 md:pl-6"
+        className="liquid-glass mx-auto flex h-16 max-w-[var(--container-width)] items-center justify-between rounded-full pl-5 pr-2 md:pl-6"
       >
         <a href="#topo" className="flex items-center gap-3 font-medium">
           <BrandMark className="h-7 w-7 text-sage" />

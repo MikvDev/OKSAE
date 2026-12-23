@@ -8,20 +8,27 @@ export default function Contact() {
       id="contato"
       className="bg-ivory py-[var(--space-32)] text-graphite"
     >
-      <Reveal className="mx-auto flex max-w-3xl flex-col items-center gap-8 px-[var(--page-padding)] text-center">
-        <p className="font-label text-[var(--text-micro)] uppercase tracking-[0.14em] text-mineral">
-          Contato
-        </p>
-        <h2 className="text-[length:var(--text-h1)]">
-          Vamos criar algo interessante?
-        </h2>
-        <p className="max-w-md text-mineral">
-          Tem um projeto em mente? Vamos conversar.
-        </p>
-        <Button href={site.contactUrl} variant="primary" className="mt-4">
-          Iniciar uma conversa
-        </Button>
-      </Reveal>
+      <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
+        <Reveal className="grid gap-10 border-t border-mineral/30 pt-8 md:grid-cols-12 md:items-end">
+          <div className="flex flex-col gap-6 md:col-span-8">
+            <p className="font-label text-[var(--text-micro)] uppercase tracking-[0.14em] text-mineral">
+              Contato
+            </p>
+            <h2 className="text-[length:var(--text-h1)]">
+              Vamos criar algo interessante?
+            </h2>
+          </div>
+
+          <div className="flex flex-col items-start gap-6 md:col-span-4 md:items-end">
+            <p className="max-w-xs text-mineral md:text-right">
+              Tem um projeto em mente? Vamos conversar.
+            </p>
+            <Button href={site.contactUrl} variant="primary">
+              Iniciar uma conversa
+            </Button>
+          </div>
+        </Reveal>
+      </div>
     </section>
   );
 }
