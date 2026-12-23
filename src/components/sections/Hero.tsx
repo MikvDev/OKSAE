@@ -6,24 +6,16 @@ export default function Hero() {
       id="topo"
       className="hero relative isolate flex min-h-[100svh] flex-col overflow-hidden bg-[#050605] text-ivory"
     >
-      <div
-        aria-hidden="true"
-        className="absolute inset-y-0 right-0 z-0 flex w-full items-center justify-center md:right-[2%] md:w-[58%]"
-      >
-        <img
-          src="/images/oksae-organic-core.svg"
-          alt=""
-          width="1400"
-          height="788"
-          fetchPriority="high"
-          decoding="async"
-          className="h-auto w-[min(100%,760px)] object-contain opacity-75 md:opacity-95"
-        />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-[-8%] z-0 flex w-[68%] items-center justify-center">
+        <div className="hero-glass-sculpture">
+          <div className="hero-glass-sculpture__inner" />
+          <div className="hero-glass-sculpture__reflection" />
+        </div>
       </div>
 
       <div
         aria-hidden="true"
-        className="absolute inset-0 z-[1] bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.96)_28%,rgb(5_6_5/.72)_54%,rgb(5_6_5/.12)_100%),linear-gradient(0deg,#050605_0%,transparent_55%)]"
+        className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(90deg,#050605_0%,rgb(5_6_5/.97)_30%,rgb(5_6_5/.76)_56%,rgb(5_6_5/.18)_100%),linear-gradient(0deg,#050605_0%,transparent_55%)]"
       />
 
       <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-width)] flex-1 flex-col justify-center px-[var(--page-padding)] pb-24 pt-36">
