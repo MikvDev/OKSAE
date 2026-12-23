@@ -4,25 +4,22 @@ import { processSteps } from "@/data/process";
 
 export default function Process() {
   return (
-    <section id="processo" className="bg-graphite py-[var(--space-32)] text-ivory">
+    <section id="processo" className="bg-[#050605] py-28 text-ivory md:py-36">
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
-        <SectionHeading eyebrow="Processo" title="Como trabalhamos" />
-
-        <ol className="relative mt-16 grid gap-12 md:grid-cols-4 md:gap-6">
-          {/* Linha que conecta as etapas (apenas desktop) */}
-          <span
-            aria-hidden="true"
-            className="absolute left-0 right-0 top-5 hidden h-px bg-ivory/15 md:block"
-          />
-
+        <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="mb-5 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">04 / Nosso processo</p>
+            <SectionHeading eyebrow="" title="Simples por natureza." />
+          </div>
+          <p className="max-w-xs text-sm leading-relaxed text-ivory/50">Um caminho colaborativo, transparente e pensado para chegar ao que realmente importa.</p>
+        </div>
+        <ol className="mt-16 grid gap-10 border-t border-ivory/20 pt-7 sm:grid-cols-2 lg:grid-cols-4">
           {processSteps.map((step, index) => (
-            <li key={step.number} className="relative list-none md:pr-6">
-              <Reveal delay={index * 120} className="flex flex-col gap-4">
-                <span className="relative z-10 flex h-10 w-10 items-center justify-center rounded-full border border-sage bg-graphite font-label text-[var(--text-small)] text-sage">
-                  {step.number}
-                </span>
-                <h3 className="mt-2 text-[length:var(--text-h3)]">{step.title}</h3>
-                <p className="text-ivory/65">{step.description}</p>
+            <li key={step.number}>
+              <Reveal delay={index * 90} className="flex h-full flex-col">
+                <span className="font-label text-xs text-sage">{step.number} <span className="text-ivory/25">/ 04</span></span>
+                <h3 className="mt-9 text-2xl">{step.title}</h3>
+                <p className="mt-3 max-w-xs text-sm leading-relaxed text-ivory/50">{step.description}</p>
               </Reveal>
             </li>
           ))}

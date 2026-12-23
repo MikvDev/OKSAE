@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import BrandMark from "@/components/ui/BrandMark";
 import { site } from "@/data/site";
 
@@ -6,57 +7,34 @@ export default async function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-graphite text-ivory">
-      <div className="mx-auto flex max-w-[var(--container-width)] flex-col gap-10 px-[var(--page-padding)] py-16 md:flex-row md:items-start md:justify-between">
-        <div className="flex flex-col gap-4">
-          <div className="flex items-center gap-3">
-            <BrandMark className="h-7 w-7 text-sage" />
-            <span className="font-medium">{site.brandName}</span>
+    <footer className="bg-[#050605] text-ivory">
+      <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)] pb-10 pt-16">
+        <div className="grid gap-12 border-b border-ivory/15 pb-16 md:grid-cols-12">
+          <div className="md:col-span-6">
+            <a href="#topo" className="inline-flex items-center gap-3">
+              <BrandMark className="h-8 w-8 text-sage" />
+              <span className="text-lg font-medium tracking-[.16em]">{site.brandName}</span>
+            </a>
+            <p className="mt-7 max-w-sm font-editorial text-3xl italic leading-tight text-sage">{site.signature}</p>
           </div>
-          <p className="font-editorial text-[1.25rem] italic text-sage">
-            {site.signature}
-          </p>
+          <div className="md:col-span-3">
+            <p className="mb-5 font-label text-[10px] uppercase tracking-[.2em] text-ivory/40">Explore</p>
+            <ul className="flex flex-col gap-3 text-sm text-ivory/65">
+              {site.nav.map((item) => <li key={item.href}><a href={item.href} className="transition-colors hover:text-sage">{item.label}</a></li>)}
+              <li><a href="#contato" className="transition-colors hover:text-sage">Contato</a></li>
+            </ul>
+          </div>
+          <div className="md:col-span-3">
+            <p className="mb-5 font-label text-[10px] uppercase tracking-[.2em] text-ivory/40">Vamos conversar?</p>
+            <a href={site.contactUrl} className="group inline-flex items-center gap-2 text-sm text-ivory/70 transition-colors hover:text-sage">
+              Entre em contato <ArrowUpRight aria-hidden="true" className="h-4 w-4 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1" />
+            </a>
+          </div>
         </div>
-
-        <nav aria-label="Secundária">
-          <ul className="flex flex-wrap gap-x-8 gap-y-3 text-[var(--text-small)] text-ivory/75">
-            {site.nav.map((item) => (
-              <li key={item.href}>
-                <a href={item.href} className="hover:text-ivory">
-                  {item.label}
-                </a>
-              </li>
-            ))}
-            <li>
-              <a href={site.contactUrl} className="hover:text-ivory">
-                Contato
-              </a>
-            </li>
-          </ul>
-        </nav>
-
-        {site.socials.length > 0 && (
-          <ul className="flex gap-6 text-[var(--text-small)] text-ivory/75">
-            {site.socials.map((social) => (
-              <li key={social.href}>
-                <a
-                  href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-ivory"
-                >
-                  {social.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-
-      <div className="border-t border-ivory/10">
-        <p className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)] py-6 font-label text-[var(--text-micro)] text-mineral">
-          © {year} {site.brandName}. Todos os direitos reservados.
-        </p>
+        <div className="flex flex-col gap-3 pt-6 text-[10px] uppercase tracking-[.16em] text-ivory/35 sm:flex-row sm:items-center sm:justify-between">
+          <span>© {year} {site.brandName}. Todos os direitos reservados.</span>
+          <a href="#topo" className="transition-colors hover:text-ivory">Voltar ao topo ↑</a>
+        </div>
       </div>
     </footer>
   );

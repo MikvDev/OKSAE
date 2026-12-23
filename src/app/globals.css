@@ -1,24 +1,15 @@
 @import "tailwindcss";
 
-/* ==========================================================================
-   DESIGN TOKENS — conforme Design System v1.0
-   ========================================================================== */
-
 @theme {
-  /* Cores */
   --color-graphite: #222722;
   --color-ivory: #f1eee5;
   --color-sage: #a4aa91;
   --color-terracotta: #c87950;
   --color-mineral: #85877f;
-
-  /* Tipografia (famílias) */
   --font-primary: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-editorial: "Fraunces", Georgia, serif;
   --font-label: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-pixel: "Silkscreen", ui-monospace, monospace;
-
-  /* Escala tipográfica (desktop, com clamp para responsividade) */
   --text-display: clamp(3.5rem, 2.5rem + 4vw, 5.5rem);
   --text-h1: clamp(3rem, 2.25rem + 3vw, 4rem);
   --text-h2: clamp(2.25rem, 1.75rem + 2vw, 3rem);
@@ -26,8 +17,6 @@
   --text-body: clamp(1rem, 0.95rem + 0.2vw, 1.125rem);
   --text-small: 0.8125rem;
   --text-micro: 0.6875rem;
-
-  /* Raios */
   --radius-sm: 8px;
   --radius-md: 16px;
   --radius-lg: 24px;
@@ -35,7 +24,6 @@
 }
 
 :root {
-  /* Spacing */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -46,156 +34,97 @@
   --space-16: 64px;
   --space-24: 96px;
   --space-32: 128px;
-
-  /* Layout */
   --container-width: 1280px;
   --page-padding: clamp(20px, 5vw, 80px);
-
-  /* Motion */
   --duration-fast: 180ms;
   --duration-normal: 350ms;
   --duration-slow: 700ms;
   --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* ==========================================================================
-   BASE
-   ========================================================================== */
-
 @layer base {
   html {
-    background: var(--color-ivory);
-    color: var(--color-graphite);
-    -webkit-font-smoothing: antialiased;
+    background: #050605;
+    color: var(--color-ivory);
     scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
   }
-
   body {
+    background: #050605;
+    color: var(--color-ivory);
     font-family: var(--font-primary);
     font-size: var(--text-body);
     line-height: 1.6;
   }
-
-  h1,
-  h2,
-  h3 {
-    font-weight: 600;
-    letter-spacing: -0.02em;
+  h1, h2, h3 {
+    font-weight: 500;
+    letter-spacing: -0.035em;
     line-height: 1.1;
     text-wrap: balance;
   }
-
-  :focus-visible {
-    outline: 2px solid var(--color-sage);
-    outline-offset: 3px;
-  }
+  ::selection { background: #b4c09a; color: #10130e; }
+  :focus-visible { outline: 2px solid #b4c09a; outline-offset: 4px; }
 }
 
-/* ==========================================================================
-   COMPONENTES DE APOIO
-   ========================================================================== */
-
-/* Revelação progressiva de conteúdo */
 .reveal {
   opacity: 0;
-  transform: translateY(16px);
-  transition:
-    opacity var(--duration-normal) var(--ease-organic),
-    transform var(--duration-slow) var(--ease-organic);
+  transform: translateY(18px);
+  transition: opacity 500ms var(--ease-organic), transform 700ms var(--ease-organic);
 }
+.reveal.is-visible { opacity: 1; transform: none; }
 
-.reveal.is-visible {
-  opacity: 1;
-  transform: none;
-}
-
-/* Efeito acrílico: vidro fosco tingido, desfoque do fundo, borda de luz e grão */
 .acrylic {
   position: relative;
-  background-color: rgb(34 39 34 / 0.38);
-  background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.06'/%3E%3C/svg%3E"),
-    linear-gradient(135deg, rgb(164 170 145 / 0.22), rgb(34 39 34 / 0.1));
-  -webkit-backdrop-filter: blur(24px) saturate(1.25);
-  backdrop-filter: blur(24px) saturate(1.25);
-  border: 1px solid rgb(241 238 229 / 0.14);
-  box-shadow:
-    inset 0 1px 0 rgb(241 238 229 / 0.22),
-    inset 0 -1px 0 rgb(0 0 0 / 0.18),
-    0 12px 32px rgb(0 0 0 / 0.28);
+  background: rgb(8 10 8 / .7);
+  -webkit-backdrop-filter: blur(24px) saturate(1.2);
+  backdrop-filter: blur(24px) saturate(1.2);
+  border: 1px solid rgb(241 238 229 / .14);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), 0 12px 32px rgb(0 0 0 / .28);
 }
-
-/* Sem suporte a backdrop-filter, usa um fundo quase opaco para manter a legibilidade */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .acrylic {
-    background-color: rgb(34 39 34 / 0.94);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .reveal {
-    opacity: 1;
-    transform: none;
-    transition: none;
-  }
-
-  /* Hero: sem vídeo em movimento, usa o poster como imagem de fundo */
-  .hero-video {
-    display: none;
-  }
-
-  .hero {
-    background-image: url("/video/forest-poster.jpg");
-    background-size: cover;
-    background-position: center;
-  }
-
-  html {
-    scroll-behavior: auto;
-  }
-}
-
-/* Vidro líquido: desfoque com distorção nas bordas (filtro #liquid-glass, Chromium). */
 .liquid-glass {
   position: relative;
   isolation: isolate;
-  background-color: rgb(241 238 229 / 0.08);
-  -webkit-backdrop-filter: blur(3px) saturate(1.6) brightness(1.08);
-  backdrop-filter: blur(3px) saturate(1.6) brightness(1.08);
-  border: 1px solid rgb(241 238 229 / 0.22);
-  box-shadow:
-    inset 0 1px 1px rgb(255 255 255 / 0.55),
-    inset 0 -1px 1px rgb(255 255 255 / 0.18),
-    inset 0 0 14px rgb(255 255 255 / 0.12),
-    0 10px 30px rgb(0 0 0 / 0.22);
+  background-color: rgb(8 10 8 / .48);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  border: 1px solid rgb(241 238 229 / .16);
+  box-shadow: inset 0 1px 1px rgb(255 255 255 / .16), 0 10px 30px rgb(0 0 0 / .25);
 }
-
 .liquid-glass::before {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
   pointer-events: none;
-  background: linear-gradient(
-    120deg,
-    rgb(255 255 255 / 0.28) 0%,
-    rgb(255 255 255 0) 35%,
-    rgb(255 255 255 0) 65%,
-    rgb(255 255 255 / 0.12) 100%
-  );
+  background: linear-gradient(120deg, rgb(255 255 255 / .13), transparent 38%, transparent 70%, rgb(255 255 255 / .05));
   z-index: -1;
 }
-
-@supports (backdrop-filter: url(#liquid-glass)) {
-  .liquid-glass {
-    -webkit-backdrop-filter: url(#liquid-glass) blur(3px) saturate(1.6) brightness(1.08);
-    backdrop-filter: url(#liquid-glass) blur(3px) saturate(1.6) brightness(1.08);
-  }
+.hero-orb, .about-glow, .services-orb, .contact-orb {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 9999px;
+  filter: blur(65px);
 }
+.hero-orb--green { width: 24rem; height: 24rem; right: -9rem; top: 24%; background: rgb(32 212 143 / .2); }
+.hero-orb--blue { width: 19rem; height: 19rem; right: 8%; bottom: 3%; background: rgb(57 44 194 / .2); }
+.about-glow { width: 25rem; height: 25rem; right: -12rem; top: 10%; background: rgb(27 174 123 / .2); }
+.services-orb { width: 22rem; height: 22rem; left: -12rem; top: 15%; background: rgb(45 193 139 / .18); }
+.contact-orb { width: 30rem; height: 30rem; right: -12rem; bottom: -15rem; background: rgb(47 54 190 / .28); }
 
+.project-art { isolation: isolate; background: #171c18; }
+.project-art--one { background: radial-gradient(circle at 48% 40%, #2b9a70 0, #0c4e39 34%, #08231b 76%); }
+.project-art--two { background: radial-gradient(circle at 80% 20%, #b7a2ed 0, #5c4d91 38%, #171421 100%); }
+.project-art--three { background: radial-gradient(circle at 35% 30%, #a9c58e 0, #4d6745 32%, #17211b 78%); }
+.project-art__grain {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: .12;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
 @media (prefers-reduced-motion: reduce) {
-  .liquid-glass {
-    -webkit-backdrop-filter: blur(24px) saturate(1.25);
-    backdrop-filter: blur(24px) saturate(1.25);
-  }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  html { scroll-behavior: auto; }
+  .hero-video { display: none; }
+  .hero { background: #050605 url("/video/forest-poster.jpg") center / cover no-repeat; }
 }

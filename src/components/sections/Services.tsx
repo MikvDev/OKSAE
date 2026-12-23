@@ -1,44 +1,37 @@
+import { ArrowUpRight } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { services } from "@/data/services";
 
 export default function Services() {
   return (
-    <section id="servicos" className="bg-graphite py-[var(--space-32)] text-ivory">
+    <section id="servicos" className="relative overflow-hidden bg-[#090b0a] py-28 text-ivory md:py-40">
+      <div aria-hidden="true" className="services-orb" />
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
-        <SectionHeading
-          eyebrow="Serviços"
-          title="O que fazemos"
-          description="Da primeira ideia à publicação, cuidamos da forma e da funcionalidade."
-        />
-
-        <ul className="mt-16 grid border-t border-ivory/15 md:grid-cols-3">
-          {services.map((service, index) => (
-            <li
-              key={service.title}
-              className="border-b border-ivory/15 md:border-b-0 md:border-l md:first:border-l-0"
-            >
-              <Reveal delay={index * 120} className="flex h-full flex-col gap-8 py-10 md:px-8 md:first:pl-0">
-                <div className="flex items-start justify-between">
-                  <service.icon aria-hidden="true" strokeWidth={1.5} className="h-8 w-8 text-sage" />
-                  <span className="font-label text-[var(--text-micro)] text-ivory/50">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                </div>
-
-                <h3 className="text-[length:var(--text-h3)]">{service.title}</h3>
-
-                <ul className="mt-auto flex flex-col text-ivory/70">
-                  {service.items.map((item) => (
-                    <li key={item} className="border-t border-ivory/10 py-3">
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </Reveal>
-            </li>
-          ))}
-        </ul>
+        <div className="grid gap-12 md:grid-cols-12">
+          <div className="md:col-span-5">
+            <p className="mb-5 font-label text-[var(--text-micro)] uppercase tracking-[.2em] text-sage">03 / Como podemos ajudar</p>
+            <SectionHeading eyebrow="" title="Boas ideias merecem crescer." description="Do primeiro esboço à experiência final, construímos cada etapa com intenção." />
+          </div>
+          <div className="md:col-span-6 md:col-start-7">
+            <ul className="border-t border-ivory/20">
+              {services.map((service, index) => (
+                <li key={service.title} className="border-b border-ivory/20">
+                  <Reveal delay={index * 100}>
+                    <div className="group flex items-start justify-between gap-6 py-7">
+                      <div>
+                        <div className="mb-3 font-label text-[10px] tracking-[.2em] text-sage">0{index + 1}</div>
+                        <h3 className="text-2xl tracking-tight">{service.title}</h3>
+                        <p className="mt-3 max-w-md text-sm leading-relaxed text-ivory/50">{service.items.join(" · ")}</p>
+                      </div>
+                      <ArrowUpRight aria-hidden="true" className="mt-2 h-5 w-5 shrink-0 text-ivory/40 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-sage" />
+                    </div>
+                  </Reveal>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
   );

@@ -1,21 +1,17 @@
 /**
  * Configuração central do site.
- *
- * - brandName: nome da marca. Troque aqui e tudo se atualiza.
- * - contactUrl: defina NEXT_PUBLIC_CONTACT_URL (ex.: um formulário ou link de agenda).
- *   Enquanto não estiver definido, o botão aponta para a própria seção de contato.
- * - socials: redes sociais. Vazio por padrão; adicione quando existirem.
+ * Atualize os links de contato e redes sociais quando estiverem definidos.
  */
 export const site = {
-  brandName: "Huebry",
+  brandName: "OKSAE",
   description:
-    "Design, desenvolvimento e experiências digitais com propósito.",
-  signature: "crie. desenvolva. explore.",
+    "Estúdio independente de design e desenvolvimento web. Criamos experiências digitais com clareza, personalidade e propósito.",
+  signature: "ideias que criam raízes.",
   contactUrl: process.env.NEXT_PUBLIC_CONTACT_URL || "#contato",
   socials: [] as { label: string; href: string }[],
   nav: [
-    { label: "Sobre", href: "#sobre" },
+    { label: "Projetos", href: "#projetos" },
+    { label: "Estúdio", href: "#sobre" },
     { label: "Serviços", href: "#servicos" },
-    { label: "Processo", href: "#processo" },
   ],
 };
