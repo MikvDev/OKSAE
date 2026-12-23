@@ -9,13 +9,18 @@ export default function Hero() {
       {/* Fundo animado em WebGL (shader) no lugar do vídeo. */}
       <ShaderBackground className="absolute inset-0 -z-10 h-full w-full" />
 
-      {/* Véu e degradê para garantir contraste do texto sobre a floresta */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-gradient-to-t from-graphite via-graphite/50 to-graphite/30"
       />
 
-      <div className="mx-auto w-full max-w-[var(--container-width)] px-[var(--page-padding)] pb-28 pt-40">
+      <div aria-hidden="true" className="hero-glass-effect">
+        <span className="hero-glass-effect__fold hero-glass-effect__fold--one" />
+        <span className="hero-glass-effect__fold hero-glass-effect__fold--two" />
+        <span className="hero-glass-effect__highlight" />
+      </div>
+
+      <div className="relative z-10 mx-auto w-full max-w-[var(--container-width)] px-[var(--page-padding)] pb-28 pt-40">
         <h1 className="max-w-4xl text-[length:var(--text-display)]">
           Digital experiences,{" "}
           <span className="font-editorial font-normal italic text-sage">
@@ -28,7 +33,6 @@ export default function Hero() {
           Design, desenvolvimento e experiências digitais com propósito.
         </p>
       </div>
-
     </section>
   );
 }
