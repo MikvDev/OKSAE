@@ -6,13 +6,11 @@ import Projects from "@/components/sections/Projects";
 import Services from "@/components/sections/Services";
 import Process from "@/components/sections/Process";
 import Contact from "@/components/sections/Contact";
-import FallingLeaves from "@/components/ui/FallingLeaves";
 
 export default function Home() {
   return (
     <>
       <Navbar />
-      <FallingLeaves />
       <main id="conteudo" className="flex-1">
         <Hero />
         <About />
