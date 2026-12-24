@@ -35,7 +35,7 @@ export default function HeroTree({ className = "" }: { className?: string }) {
 
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
-    camera.position.set(0, 1.4, 14);
+    camera.position.set(0, 1.6, 13.5);
     camera.lookAt(0, 1.7, 0);
 
     scene.add(new THREE.HemisphereLight(0xf4efe6, 0x5f6a3c, 1.1));
@@ -44,15 +44,15 @@ export default function HeroTree({ className = "" }: { className?: string }) {
     scene.add(sun);
 
     // Materiais em tons da marca (verde-floresta, oliva, sálvia, tronco).
-    const leafMats = [0x5f7a2e, 0x7d8a50, 0x9bb36a, 0xb4c09a].map(
+    const leafMats = [0xe2a23c, 0xc7842a, 0xf2c45e, 0xb36d2a].map(
       (c) => new THREE.MeshStandardMaterial({ color: c, flatShading: true, roughness: 0.75 })
     );
-    const woodMat = new THREE.MeshStandardMaterial({ color: 0x6b5444, flatShading: true, roughness: 0.9 });
-    const groundMat = new THREE.MeshStandardMaterial({ color: 0x8fa05c, flatShading: true, roughness: 1 });
+    const woodMat = new THREE.MeshStandardMaterial({ color: 0x5e3f4f, flatShading: true, roughness: 0.9 });
+    const groundMat = new THREE.MeshStandardMaterial({ color: 0xc99a4a, flatShading: true, roughness: 1 });
 
     const tree = new THREE.Group();
-    tree.scale.setScalar(0.78);
-    tree.position.set(0, 0.35, 0);
+    tree.scale.setScalar(1.0);
+    tree.position.set(0, -0.1, 0);
     scene.add(tree);
 
     // Chão
@@ -93,10 +93,10 @@ export default function HeroTree({ className = "" }: { className?: string }) {
     for (let i = 0; i < 64; i++) {
       const theta = rand() * Math.PI * 2;
       const r = Math.sqrt(rand());
-      const x = Math.cos(theta) * r * 1.7;
+      const x = Math.cos(theta) * r * 2.1;
       const z = Math.sin(theta) * r * 1.1;
       const y = (rand() - 0.3) * 0.9 + Math.sqrt(Math.max(0, 1 - r * r)) * 0.4;
-      const size = 0.42 + rand() * 0.35;
+      const size = 0.55 + rand() * 0.4;
       const mesh = new THREE.Mesh(geo, leafMats[Math.floor(rand() * leafMats.length)]);
       mesh.position.set(x, y, z);
       mesh.scale.setScalar(size);
