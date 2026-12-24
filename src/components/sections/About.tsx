@@ -4,7 +4,6 @@ import AboutModel from "@/components/ui/AboutModel";
 export default function About() {
   return (
     <section id="sobre" className="relative overflow-hidden bg-graphite py-32 text-ivory md:py-44">
-      <div aria-hidden="true" className="about-glow" />
       <div className="mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="grid gap-12 md:grid-cols-12 md:items-center">
           <div className="md:col-span-5">

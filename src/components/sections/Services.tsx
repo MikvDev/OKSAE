@@ -115,7 +115,6 @@ export default function Services() {
 
   return (
     <section id="servicos" className="relative overflow-hidden bg-graphite py-28 text-ivory md:py-40">
-      <div aria-hidden="true" className="services-orb" />
       <div className="relative mx-auto max-w-[var(--container-width)] px-[var(--page-padding)]">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
