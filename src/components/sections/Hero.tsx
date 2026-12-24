@@ -1,4 +1,4 @@
-import ShaderBackground from "@/components/ui/ShaderBackground";
+import HeroTree from "@/components/ui/HeroTree";
 
 export default function Hero() {
   return (
@@ -7,7 +7,7 @@ export default function Hero() {
       className="hero relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-graphite text-ivory"
     >
       {/* Fundo animado em WebGL (shader) no lugar do vídeo. */}
-      <ShaderBackground className="absolute inset-0 -z-10 h-full w-full" />
+      <HeroTree className="absolute inset-0 -z-10 h-full w-full" />
 
       <div
         aria-hidden="true"
