@@ -1,4 +1,5 @@
 import Reveal from "@/components/ui/Reveal";
+import AboutModel from "@/components/ui/AboutModel";
 
 export default function About() {
   return (
@@ -12,6 +13,9 @@ export default function About() {
               <h2 className="text-[clamp(2.5rem,5vw,4.75rem)] font-medium leading-[1.02] tracking-[-.06em]">
                 O que é a OKSAE?
               </h2>
+            </Reveal>
+            <Reveal delay={200}>
+              <AboutModel className="mt-12" />
             </Reveal>
           </div>
           <div className="md:col-span-6 md:col-start-7">
